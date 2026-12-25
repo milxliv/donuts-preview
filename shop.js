@@ -5,8 +5,10 @@ const defaults = {
   phone: '(661) 725-5381',
   street: '1213 Cecil Ave',
   city: 'Delano, CA 93215',
-  allDay: true,
-  // Sunday first. Used only when allDay is false. An empty opening time means closed.
+  // Not confirmed by the owners yet, so the site says to call. Set allDay for 24 hours, or hoursSet to show the days below.
+  allDay: false,
+  hoursSet: false,
+  // Sunday first. Used only when hoursSet is true. An empty opening time means closed.
   hours: Array.from({length: 7}, () => ({open: '05:00', close: '20:00'})),
   special: {on: false, en: '', es: ''},
   // dozen: price of a full box of 12 (blank = no dozen deal). tax: percent, charged only on items marked taxable.
@@ -29,33 +31,33 @@ const defaults = {
   // Prices are from the boards in the shop, photographed December 2026.
   // look = which drawing to use: glazed, choc, sprinkles, crumb, twist, maple, chocbar, buttermilk, fritter, claw, roll, cinnamon or half
   menu: [
-    {id: 'glazed',     look: 'glazed',     on: true, price: '1.75', en: 'Glazed donut', es: 'Dona glaseada'},
-    {id: 'choc',       look: 'choc',       on: true, price: '1.75', en: 'Chocolate donut', es: 'Dona de chocolate'},
-    {id: 'sprinkles',  look: 'sprinkles',  on: true, price: '1.75', en: 'Iced cake donut', es: 'Dona de pastel con glaseado'},
-    {id: 'crumb',      look: 'crumb',      on: true, price: '1.75', en: 'Crumb donut', es: 'Dona con migas dulces'},
-    {id: 'twist',      look: 'twist',      on: true, price: '1.75', en: 'Twist', es: 'Trenza'},
-    {id: 'maple',      look: 'maple',      on: true, price: '1.75', en: 'Maple bar', es: 'Barra de maple'},
-    {id: 'chocbar',    look: 'chocbar',    on: true, price: '1.75', en: 'Chocolate bar', es: 'Barra de chocolate'},
-    {id: 'buttermilk', look: 'buttermilk', on: true, price: '2.25', en: 'Buttermilk bar', es: 'Barra de buttermilk'},
-    {id: 'fritter',    look: 'fritter',    on: true, price: '3.50', en: 'Apple fritter', es: 'Fritter de manzana'},
-    {id: 'claw',       look: 'claw',       on: true, price: '3.50', en: 'Bear claw', es: 'Garra de oso'},
-    {id: 'roll',       look: 'roll',       on: true, price: '3.50', en: 'Chocolate chip roll', es: 'Rollo con chispas de chocolate'},
-    {id: 'cinnamon',   look: 'cinnamon',   on: true, price: '3.50', en: 'Cinnamon roll', es: 'Rollo de canela'},
+    {id: 'glazed',     look: 'glazed',     on: true, row: 'classics', price: '1.75', en: 'Glazed donut', es: 'Dona glaseada'},
+    {id: 'choc',       look: 'choc',       on: true, row: 'classics', price: '1.75', en: 'Chocolate donut', es: 'Dona de chocolate'},
+    {id: 'sprinkles',  look: 'sprinkles',  on: true, row: 'classics', price: '1.75', en: 'Iced cake donut', es: 'Dona de pastel con glaseado'},
+    {id: 'crumb',      look: 'crumb',      on: true, row: 'classics', price: '1.75', en: 'Crumb donut', es: 'Dona con migas dulces'},
+    {id: 'twist',      look: 'twist',      on: true, row: 'classics', price: '1.75', en: 'Twist', es: 'Trenza'},
+    {id: 'maple',      look: 'maple',      on: true, row: 'classics', price: '1.75', en: 'Maple bar', es: 'Barra de maple'},
+    {id: 'chocbar',    look: 'chocbar',    on: true, row: 'classics', price: '1.75', en: 'Chocolate bar', es: 'Barra de chocolate'},
+    {id: 'buttermilk', look: 'buttermilk', on: true, row: 'filled', price: '2.25', en: 'Buttermilk bar', es: 'Barra de buttermilk'},
+    {id: 'fritter',    look: 'fritter',    on: true, row: 'big', price: '3.50', en: 'Apple fritter', es: 'Fritter de manzana'},
+    {id: 'claw',       look: 'claw',       on: true, row: 'big', price: '3.50', en: 'Bear claw', es: 'Garra de oso'},
+    {id: 'roll',       look: 'roll',       on: true, row: 'big', price: '3.50', en: 'Chocolate chip roll', es: 'Rollo con chispas de chocolate'},
+    {id: 'cinnamon',   look: 'cinnamon',   on: true, row: 'big', price: '3.50', en: 'Cinnamon roll', es: 'Rollo de canela'},
   ],
   extras: [
-    {id: 'holes',    on: true, price: '1.00', en: 'Donut holes, 8 pieces', es: 'Bolitas de dona, 8 piezas'},
-    {id: 'coffee',   on: true, price: '2.00', en: 'Small coffee', es: 'Café chico'},
-    {id: 'coffee-m', on: true, price: '2.25', en: 'Medium coffee', es: 'Café mediano'},
-    {id: 'coffee-l', on: true, price: '2.50', en: 'Large coffee', es: 'Café grande'},
+    {id: 'holes',    on: true, row: 'holes', price: '1.00', en: 'Donut holes, 8 pieces', es: 'Bolitas de dona, 8 piezas'},
+    {id: 'coffee',   on: true, row: 'coffee', size: 0, price: '2.00', en: 'Small coffee', es: 'Café chico'},
+    {id: 'coffee-m', on: true, row: 'coffee', size: 1, price: '2.25', en: 'Medium coffee', es: 'Café mediano'},
+    {id: 'coffee-l', on: true, row: 'coffee', size: 2, price: '2.50', en: 'Large coffee', es: 'Café grande'},
   ],
   // The full price board on the website
   board: [
-    {en: 'Classics', es: 'Clásicas', price: '$1.75', list: "Glazed, maple, chocolate, sugar, crumb, coconut, twists, bars, iced cake and devil's food", lista: "Glaseada, maple, chocolate, azúcar, migas, coco, trenzas, barras, de pastel con glaseado y devil's food"},
-    {en: 'Filled and buttermilk', es: 'Rellenas y buttermilk', price: '$2.25', list: 'Fancy filled, filled bars and buttermilk bars', lista: 'Rellenas especiales, barras rellenas y barras de buttermilk'},
-    {en: 'Big pastries', es: 'Piezas grandes', price: '$3.50', list: 'Apple fritter, bear claw, cinnamon roll, butterfly, chocolate chip and peanut butter', lista: 'Fritter de manzana, garra de oso, rollo de canela, mariposa, chispas de chocolate y crema de cacahuate'},
-    {en: 'Donut holes', es: 'Bolitas de dona', price: '$1.00', list: '8 pieces', lista: '8 piezas'},
+    {id: 'classics', en: 'Classics', es: 'Clásicas', price: '$1.75', list: "Glazed, maple, chocolate, sugar, crumb, coconut, twists, bars, iced cake and devil's food", lista: "Glaseada, maple, chocolate, azúcar, migas, coco, trenzas, barras, de pastel con glaseado y devil's food"},
+    {id: 'filled', en: 'Filled and buttermilk', es: 'Rellenas y buttermilk', price: '$2.25', list: 'Fancy filled, filled bars and buttermilk bars', lista: 'Rellenas especiales, barras rellenas y barras de buttermilk'},
+    {id: 'big', en: 'Big pastries', es: 'Piezas grandes', price: '$3.50', list: 'Apple fritter, bear claw, cinnamon roll, butterfly, chocolate chip and peanut butter', lista: 'Fritter de manzana, garra de oso, rollo de canela, mariposa, chispas de chocolate y crema de cacahuate'},
+    {id: 'holes', en: 'Donut holes', es: 'Bolitas de dona', price: '$1.00', list: '8 pieces', lista: '8 piezas'},
     // sizes: small, medium, large, extra large. Leave one blank if there isn't that size.
-    {en: 'Coffee', es: 'Café', sizes: ['2.00', '2.25', '2.50', ''], list: '', lista: ''},
+    {id: 'coffee', en: 'Coffee', es: 'Café', sizes: ['2.00', '2.25', '2.50', ''], list: '', lista: ''},
     {en: 'Hot chocolate, cappuccino', es: 'Chocolate caliente, capuchino', sizes: ['3.00', '3.50', '4.00', ''], list: '', lista: ''},
     {en: 'Soda', es: 'Refresco', sizes: ['1.75', '2.00', '2.25', '2.75'], list: '', lista: ''},
     {en: 'Snow cone', es: 'Raspado', sizes: ['3.00', '', '4.50', ''], list: 'Cherry, grape, watermelon, strawberry, bubble gum, blueberry, apple', lista: 'Cereza, uva, sandía, fresa, chicle, mora azul, manzana'},

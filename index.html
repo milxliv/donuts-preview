@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foster's Donuts, Delano CA: open 24 hours with a drive-thru</title>
+<meta name="description" content="Donuts, apple fritters, maple bars and coffee at 1213 Cecil Ave, Delano, CA. Open 24 hours with a drive-thru. Call (661) 725-5381.">
+<!-- Concept only. Delete this line when the owners approve the site and it goes live. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4a1526">
+<!-- Tells Google the address, hours and phone number -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"Foster's Donuts","telephone":"+1-661-725-5381",
+"address":{"@type":"PostalAddress","streetAddress":"1213 Cecil Ave","addressLocality":"Delano","addressRegion":"CA","postalCode":"93215","addressCountry":"US"},
+"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Lilita+One&display=swap">
+<style>
+:root{color-scheme:light;--pink:#f58fb0;--deep:#e2638d;--gold:#ffd35c;--wine:#4a1526;
+ --bg:#ffe1ea;--bg2:#fff;--ink:#4a1526;--card:#fff;--btn:#4a1526;--btnink:#fff;
+ --big:"Lilita One","Arial Rounded MT Bold",sans-serif}
+body.night{color-scheme:dark;--bg:#21103a;--bg2:#2d1749;--ink:#ffeaf1;--card:#3d2260;--btn:#ffeaf1;--btnink:#2a1140}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,"Segoe UI",sans-serif;overflow-x:hidden;overflow-x:clip}
+h1,h2,h3,.logo{font-family:var(--big);font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.7rem,5.6vw,5rem)}
+h2{font-size:clamp(2.1rem,4.4vw,3.6rem)}
+h3{font-size:1.3rem}
+p{margin:0;max-width:60ch}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+svg{display:block;width:100%;height:auto}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+.band{padding:clamp(56px,8vw,110px) max(5vw,16px);background:var(--bg)}
+.in{max-width:1240px;margin:auto}
+.note{background:var(--wine);color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+.note p{max-width:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border:0;border-radius:25px;background:var(--btn);color:var(--btnink);font-weight:700;text-decoration:none}
+.btn.gold{background:var(--gold);color:var(--wine)}
+.btn:disabled{opacity:.6;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.draft{justify-self:start;font-size:14px;padding:3px 12px;border:2px dashed currentColor;border-radius:14px}
+header{position:sticky;top:0;z-index:9;background:var(--bg);padding:8px max(5vw,16px)}
+header .in{display:flex;align-items:center;gap:26px}
+.logo{font-size:1.6rem;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:24px}
+nav a{font-weight:600;padding:10px 0;text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+#lang{min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:22px;background:none;font-weight:700}
+
+/* First look, for people who have never been */
+.hello{background:var(--gold);color:var(--wine);padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.hello :focus-visible,.first :focus-visible{outline-color:var(--wine)}
+.hello .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hello .in>div{display:grid;gap:20px;justify-items:start}
+.hello p{font-size:1.15rem}
+.hello .btn{background:var(--wine);color:#fff}.hello .btn.light{background:#fff;color:var(--wine)}
+.hello figure{aspect-ratio:5/4;background:#fff6ec}
+.offer{background:#fff;border-radius:20px;padding:18px 22px;display:grid;gap:8px;justify-items:start;width:100%}
+.offer b{font:400 1.5rem/1.1 var(--big)}.offer .draft,.proof .draft{font-size:14px}
+.proof{background:#d9604f;background:#a83a2c;color:#fff;padding:clamp(28px,4vw,48px) max(5vw,16px)}
+.proof .in{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:20px clamp(24px,5vw,72px);align-items:center}
+.proof b{font:400 clamp(3.4rem,7vw,5.5rem)/1 var(--big)}
+.proof .score{display:flex;align-items:center;gap:16px}
+.proof .draft{grid-column:1/-1}
+.proof :focus-visible{outline-color:#fff}
+.first .in{display:grid;gap:28px}
+#firsts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#firsts article{display:grid;gap:10px;justify-items:center;text-align:center;align-content:start}
+#firsts svg{max-width:210px}
+#firsts img{display:block;width:100%;max-width:340px;height:auto;aspect-ratio:1;object-fit:cover;border-radius:24px}
+.board{display:grid;gap:28px}
+#board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(36px,7vw,100px);align-items:start}
+#board table{width:100%;border-collapse:collapse}#board tr+tr,#board tbody tr{border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+#board th,#board td{padding:14px 0;vertical-align:baseline;text-align:left;font-weight:400}
+#board thead th{padding:0 0 10px;font-weight:600;font-size:15px}
+#board thead th:first-child,#board tbody b{font:400 1.3rem/1.2 var(--big)}
+#board thead th:first-child{font-size:1.7rem}
+#board th span{display:block;font-size:15px;line-height:1.45;padding:3px 16px 0 0}
+#board td,#board thead th+th{width:66px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+#board td{font-weight:600}
+
+/* The day */
+.day{position:relative;overflow:hidden;isolation:isolate;padding:clamp(20px,3vw,44px) max(5vw,16px) 0;background:linear-gradient(var(--s1,#5fbdea),var(--s2,#cdeefa) 78%);color:var(--on,#2a0b18)}
+.day>*{position:relative}
+#stars,#sun,#moon,#valley{position:absolute;z-index:-1;pointer-events:none}
+#stars{inset:0 0 40%;opacity:var(--n,0);background-image:radial-gradient(circle,#fff 1.4px,transparent 2px),radial-gradient(circle,#ffe1ea 1px,transparent 1.6px),radial-gradient(circle,#fff 1px,transparent 1.5px);background-size:190px 170px,130px 110px,83px 97px;background-position:20px 30px,70px 12px,44px 60px}
+#sun,#moon{left:0;top:0;width:clamp(80px,10vw,150px);aspect-ratio:1;border-radius:50%}
+#sun{background:#ffe88a;box-shadow:0 0 0 18px #ffe88a55,0 0 0 40px #ffe88a2b}
+#moon{opacity:var(--n,0);background:radial-gradient(circle at 66% 36%,#d9cdf0 0 9%,transparent 10%),radial-gradient(circle at 34% 62%,#d9cdf0 0 13%,transparent 14%),#f4eefc}
+#valley{left:0;right:0;bottom:0;height:400px}
+#valley svg{height:100%}
+.day .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:20px clamp(24px,5vw,80px);align-items:center;padding-bottom:218px}
+.say{display:grid;gap:22px;justify-items:start}
+.card{display:grid;grid-template-columns:104px minmax(0,1fr);gap:6px 20px;align-items:center;width:100%;max-width:520px;padding:20px;border-radius:24px;background:var(--card);color:var(--ink);min-height:216px}
+.card>div:last-child{display:grid;gap:10px;justify-items:start}
+#line{font:400 1.6rem/1.12 var(--big)}
+#dial{position:relative;width:min(100%,56svh,420px);margin:auto;aspect-ratio:1;border-radius:50%;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#dial:active{cursor:grabbing}
+#dial:focus-visible{outline:5px solid var(--gold);outline-offset:6px}
+#clock{font:400 43px var(--big)}
+.turn{grid-column:2;justify-self:center;background:var(--card);color:var(--ink);border-radius:20px;padding:6px 18px;display:flex;align-items:center;gap:12px;font-weight:700}
+#jump{grid-column:1/-1;display:flex;gap:10px;overflow-x:auto;padding:4px;scrollbar-width:none}
+#jump button{flex:1 0 auto;min-height:56px;padding:6px 18px;border:0;border-radius:18px;background:var(--card);color:var(--ink);font-weight:700;line-height:1.2}
+#jump button[aria-pressed=true]{background:var(--gold);color:var(--wine)}
+#jump span{display:block;font-weight:400;font-size:14px}
+
+/* Things that move in the valley */
+.car{animation:drive 17s linear infinite;transition:opacity .8s}
+.car.b{animation-duration:23s;animation-delay:-9s}
+.car.c{animation-duration:20s;animation-delay:-14s}
+@keyframes drive{0%{transform:translateX(-260px)}38%{transform:translateX(690px);animation-timing-function:ease-out}44%,60%{transform:translateX(770px);animation-timing-function:ease-in}66%{transform:translateX(850px)}100%{transform:translateX(1760px)}}
+.beam{opacity:var(--n,0)}
+.bulb{animation:twinkle 2.4s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.45}to{opacity:1}}
+.petal{animation:fall 9s linear infinite}
+@keyframes fall{0%{transform:translate(0,-60px);opacity:0}15%,85%{opacity:1}100%{transform:translate(-90px,300px);opacity:0}}
+.fog{opacity:var(--fog,0)}
+.fog>*{animation:drift 26s ease-in-out infinite alternate}.fog>:nth-child(2){animation-duration:37s;animation-direction:alternate-reverse}
+@keyframes drift{from{transform:translateX(-90px)}to{transform:translateX(90px)}}
+#pick{position:relative}
+.mug{position:absolute;right:-12px;bottom:-26px;width:58%}
+.steam{animation:rise 3.2s ease-out infinite}.steam:nth-child(2){animation-delay:-1.1s}.steam:nth-child(3){animation-delay:-2.2s}
+@keyframes rise{0%{transform:translateY(12px);opacity:0}35%{opacity:.9}100%{transform:translateY(-16px);opacity:0}}
+.still *{animation-play-state:paused!important}
+#still{grid-column:1/-1;justify-self:end;min-height:44px;padding:0 16px;border:0;border-radius:22px;background:var(--card);color:var(--ink);font-weight:700;font-size:15px}
+
+/* The box */
+.fill{background:var(--bg2)}
+.fill .in{display:grid;gap:30px}
+#sets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#sets button{display:grid;gap:2px;align-content:start;text-align:left;padding:16px 20px;border:0;border-radius:18px;background:var(--bg)}
+#sets button:hover,#items button:hover:enabled{background:var(--gold);color:var(--wine)}
+#sets .now{background:var(--pink);color:var(--wine)}
+#sets b{font-size:1.15rem}
+.pack{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+#items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#items>*{display:grid;gap:8px;justify-items:center;align-content:start;text-align:center;padding:14px 8px 16px;border:0;border-radius:18px;background:none;font-weight:700;line-height:1.2}
+#items button:disabled{opacity:.45;cursor:default}
+#items svg{max-width:130px;transition:transform .25s}
+#items button:hover:enabled svg{transform:rotate(14deg) scale(1.06)}
+#items span{font-weight:400;font-size:14px}
+.side{display:grid;gap:18px;position:sticky;top:84px;z-index:2}
+.box{position:relative;background:var(--deep);border-radius:18px;padding:14px;box-shadow:0 14px 0 #b9446c;perspective:1100px;margin-bottom:12px}
+#slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:#fff6ec;border-radius:8px;padding:10px;box-shadow:inset 0 8px 0 #ecd6c9}
+#slots button{aspect-ratio:1;border:0;background:none;padding:2px;border-radius:50%}
+#slots button:focus-visible{outline-color:var(--wine)}
+#slots button:disabled{cursor:default}
+#slots button:disabled::before{content:"";display:block;width:70%;aspect-ratio:1;margin:auto;border:2px dashed #cfa695;border-radius:50%}
+#lid{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:6px;border-radius:18px;background:var(--pink);color:var(--wine);transform-origin:top;transform:rotateX(100deg);visibility:hidden;transition:transform .6s cubic-bezier(.3,1.3,.5,1),visibility 0s .6s;box-shadow:inset 0 0 0 5px #ffb3ca}
+#lid b{font:400 clamp(1.8rem,4vw,3rem)/1 var(--big)}
+.shut #lid{transform:none;visibility:visible;transition-delay:.45s,.45s}
+#packed{display:grid;gap:10px;width:100%}
+#packed>div{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;background:var(--pink);color:var(--wine);border-radius:14px;padding:12px 14px}
+#packed .mini{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:2px;background:#fff6ec;border-radius:8px;padding:5px}
+#packed .row{gap:8px}
+#packed button{min-height:44px;padding:0 14px;border:0;border-radius:22px;background:#fff;color:var(--wine);font-weight:700}
+#packed :focus-visible{outline-color:var(--wine)}
+#list{margin:0;padding:0;list-style:none;font-weight:700}
+#list li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:2px solid var(--pink)}
+
+#special{background:var(--gold);color:var(--wine);font-weight:700;text-align:center;padding:12px 16px}
+#special p{max-width:none}
+.price{font-weight:400;font-size:15px}
+.order{background:var(--pink);color:var(--wine)}
+.order .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:start}
+.order .in>*{display:grid;gap:16px;justify-items:start}
+.order ul{margin:0;padding:0;list-style:none;font-weight:700;width:100%}
+.order li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:2px solid var(--wine)}
+form{background:#fff;color:var(--wine);border-radius:24px;padding:clamp(20px,3vw,36px);color-scheme:light}
+form label{display:grid;gap:4px;font-weight:700;width:100%}
+form input,form textarea{width:100%;min-height:50px;padding:10px 14px;border:2px solid #a8657c;border-radius:14px;background:#fff;color:var(--wine);font:16px Figtree,"Segoe UI",sans-serif}
+form .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;width:100%}
+form .btn,.order .draft{color:var(--wine)}form .btn{background:var(--wine);color:#fff}
+form :focus-visible{outline-color:var(--wine)}
+#sent{font-weight:700}
+
+#cost{width:100%;font-weight:600}#cost div{display:flex;justify-content:space-between;gap:16px;padding:3px 0}#cost .sum{font:400 1.7rem/1.2 var(--big)}
+#mine{background:#fff;border-radius:20px;padding:20px;display:grid;gap:12px;justify-items:start;width:100%}
+#mine b{font:400 1.4rem/1.15 var(--big)}#mine .btn{background:var(--wine);color:#fff}
+
+.sheet{background:#fff;color:var(--wine);border-radius:24px;padding:clamp(20px,3vw,36px);color-scheme:light;width:100%}
+.sheet .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;width:100%}
+.sheet label{display:grid;gap:4px;font-weight:700}
+.sheet input{width:100%;min-height:50px;padding:10px 14px;border:2px solid #a8657c;border-radius:14px;background:#fff;color:var(--wine);font:16px Figtree,"Segoe UI",sans-serif}
+.big-call{display:block;width:100%;padding:20px;border-radius:20px;background:var(--gold);text-align:center;text-decoration:none;font:400 clamp(1.5rem,3.4vw,2.4rem)/1.1 var(--big)}
+.sheet :focus-visible{outline-color:var(--wine)}
+
+/* People, photos, parties, visit */
+.people .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(24px,5vw,72px)}
+.people .in>div{display:grid;gap:16px;align-content:start}
+figure{position:relative;margin:0;aspect-ratio:4/3;border-radius:24px;overflow:hidden;background:#f9b9cd}
+figure svg,figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+figcaption{position:absolute;inset:auto 0 0;padding:10px 16px;background:var(--wine);color:#fff;font-size:15px}
+blockquote{margin:0;font-size:1.3rem;font-weight:600;line-height:1.5}
+.shots{background:var(--pink);color:var(--wine)}
+.shots .in{display:grid;gap:30px}
+.shots .in>div{display:grid;grid-template-columns:5fr 4fr 4fr;gap:16px}
+.shots figure{aspect-ratio:auto;height:clamp(260px,30vw,400px)}
+.party{background:var(--bg2)}
+.party .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.party .in>div{display:grid;gap:18px;justify-items:start}
+.party .in>.sum{background:var(--gold);color:var(--wine);border-radius:24px;padding:clamp(24px,3vw,44px);gap:12px}
+.party .sum .btn{background:var(--wine);color:#fff}
+.party .sum .btn.gold{background:#fff;color:var(--wine)}
+.party label{font-weight:700}
+.step{display:flex;gap:10px}
+.step button{width:52px;height:52px;border:0;border-radius:50%;background:var(--btn);color:var(--btnink);font-size:1.6rem;line-height:1}
+.step input{width:110px;height:52px;border:2px solid var(--ink);border-radius:14px;background:var(--card);color:var(--ink);font:700 1.4rem Figtree,"Segoe UI",sans-serif;text-align:center}
+#total{font:400 clamp(3rem,7vw,5rem)/1 var(--big)}
+.visit .in{display:grid;gap:34px}
+.wink{display:grid;gap:14px;justify-items:start}
+.where{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px;align-items:end;border-top:3px solid var(--ink);padding-top:34px}
+.where h2{font-size:clamp(2.6rem,7vw,6rem)}
+.where>div{display:grid;gap:18px;justify-items:start}
+footer{background:var(--wine);color:#fff;padding:40px max(5vw,16px)}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:center}
+.bar{display:none}
+@media(max-width:860px){
+ nav{display:none}
+ .day .in{grid-template-columns:minmax(0,1fr)}
+ .day h2{text-align:center}
+ .hello .in,.proof .in{grid-template-columns:minmax(0,1fr)}
+ .hello .in>div{display:contents}.hello figure{order:-1}.hello h1{order:-2}
+ #board{grid-template-columns:minmax(0,1fr)}#board td,#board thead th+th{width:54px}
+ #firsts img{border-radius:14px}
+ #firsts{gap:8px}#firsts .btn{padding:0 14px}#firsts h3{font-size:1.05rem}#firsts p{display:none}
+ .say{display:contents}
+ #dial{width:min(100%,380px);grid-row:2}
+ .turn{grid-column:1;grid-row:3}
+ .day .row{display:none}
+ .card{grid-template-columns:76px minmax(0,1fr);margin:auto}
+ #jump{margin:0 -16px;padding:4px 16px}
+ .pack,.order .in,.people .in,.party .in,.where,.shots .in>div{grid-template-columns:minmax(0,1fr)}
+ #sets{display:flex;overflow-x:auto;margin:0 -16px;padding:4px 16px}
+ #sets button{flex:0 0 240px}
+ .pack{gap:16px}
+ .side{display:contents}
+ #count,#next,#packed{order:-1}
+ #packed{display:flex;overflow-x:auto;margin:0 -16px;padding:0 16px;width:auto}#packed>div{flex:0 0 min(330px,86vw)}#packed .row{gap:6px}#packed button{padding:0 11px;font-size:15px}
+ .box{order:-1;position:sticky;top:68px;z-index:3;padding:8px}
+ #slots{grid-template-columns:repeat(6,minmax(0,1fr));padding:8px 4px 4px;gap:2px}
+ .bar .btn{padding:0 8px}.bar{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;position:fixed;inset:auto 0 0;z-index:8;padding:10px 16px;background:var(--bg)}
+ footer{padding-bottom:110px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.car{transform:translateX(1010px)}.car.b,.car.c,.petal,#still{display:none}}
+</style>
+<meta property="og:title" content="Donuts in Delano, open 24 hours">
+<meta property="og:description" content="Design concept: spin the donut clock and fill a box.">
+<meta property="og:image" content="https://milxliv.github.io/donuts-preview/photos/hero.jpg">
+<meta property="og:url" content="https://milxliv.github.io/donuts-preview/">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <radialGradient id="dough" cx=".4" cy=".35" r=".75"><stop offset=".5" stop-color="#e3a158"/><stop offset="1" stop-color="#b26a2c"/></radialGradient>
+  <linearGradient id="glaze" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#ffdf9e"/><stop offset="1" stop-color="#e59d45"/></linearGradient>
+  <linearGradient id="maple" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#dfa062"/><stop offset="1" stop-color="#b0692f"/></linearGradient>
+  <linearGradient id="choc" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#7d4227"/><stop offset="1" stop-color="#431c10"/></linearGradient>
+  <radialGradient id="fry" cx=".4" cy=".3" r=".8"><stop stop-color="#dd9a50"/><stop offset="1" stop-color="#95501f"/></radialGradient>
+  <linearGradient id="icing" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#ffe3a3"/><stop offset=".55" stop-color="#f6bd62"/><stop offset="1" stop-color="#e39a3f"/></linearGradient>
+  <linearGradient id="beam"><stop stop-color="#fff3b8" stop-opacity=".85"/><stop offset="1" stop-color="#fff3b8" stop-opacity="0"/></linearGradient>
+  <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity=".82"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient>
+</defs></svg>
+<div class="note"><p data-es="Diseño de muestra. No es el sitio oficial de Foster's Donuts.">Design concept. Not the official Foster's Donuts website.</p></div>
+<header><div class="in">
+  <a class="logo" href="#top">Foster's Donuts</a>
+  <nav><a href="#menu" data-es="Menú">Menu</a><a href="#fill" data-es="Tu caja">Your box</a><a href="#party" data-es="Fiestas">Parties</a><a href="#visit" data-es="Visítanos">Visit</a></nav>
+  <button id="lang" lang="es">Español</button>
+</div></header>
+
+<div id="special" hidden><p></p></div>
+<main id="top">
+<section class="hello"><div class="in">
+  <div>
+    <h1 id="title">Donuts in Delano, open 24 hours</h1>
+    <p data-es="Donas glaseadas, fritters de manzana, barras de buttermilk y café en Cecil Avenue. Entra o usa el drive-thru.">Glazed donuts, apple fritters, buttermilk bars and coffee on Cecil Avenue. Come in or use the drive-thru.</p>
+    <div class="row">
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=x" data-es="Cómo llegar">Get directions</a>
+      <a class="btn light" href="#fill" data-es="Arma tu caja">Build a box</a>
+    </div>
+  </div>
+  <figure data-photo="hero"><figcaption hidden></figcaption></figure>
+</div></section>
+
+<section class="band first"><div class="in">
+  <h2 data-es="¿Primera vez? Empieza aquí">New here? Start with these</h2>
+  <div id="firsts"></div>
+</div></section>
+<section class="day" id="day">
+  <div id="stars"></div><div id="sun"></div><div id="moon"></div><div id="valley"></div>
+  <div class="in">
+    <div class="say">
+      <h2 data-es="¿A qué hora vienes?">What time are you coming by?</h2>
+      <div class="card">
+        <div id="pick"></div>
+        <div><p id="line"></p><p id="more-line"></p><button class="btn gold" id="addPick"></button><p class="draft" id="secret"></p></div>
+      </div>
+    </div>
+    <div id="dial" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="1439"></div>
+    <p class="turn" data-es="Gira la dona para cambiar la hora">Turn the donut to change the time</p>
+    <div id="jump"></div>
+    <button id="still" aria-pressed="false"></button>
+  </div>
+</section>
+
+<section class="band" id="menu"><div class="in board">
+  <h2 data-es="Menú y precios">Menu and prices</h2>
+  <div id="board"></div>
+  <p data-es="Aceptamos tarjeta y Apple Pay.">We take cards and Apple Pay.</p>
+</div></section>
+<section class="band fill" id="fill"><div class="in">
+  <h2 data-es="Llena tu caja">Fill your box</h2>
+  <p data-es="Toca una dona para agregarla, o empieza con una docena lista. La selección cambia durante el día.">Tap a donut to drop it in, or start with a ready-made dozen. What's on the shelf can change through the day.</p>
+  <div id="sets"></div>
+  <div class="pack">
+    <div id="items"></div>
+    <div class="side">
+      <div class="box" id="box"><div id="slots"></div><div id="lid"><b>Foster's Donuts</b><span data-es="Una docena, lista">One dozen, ready to go</span></div></div>
+      <p id="count" aria-live="polite"></p>
+      <div class="row" id="next"><a class="btn gold" href="#order" id="go-order"></a></div>
+      <div id="packed"></div>
+      <div class="row"><button class="btn" id="copy"></button><button class="btn" id="peek"></button><button class="btn" id="clear" data-es="Vaciar la caja">Empty the box</button></div>
+      <ul id="list"></ul>
+      <p data-es="Muestra esta lista en el mostrador, léela en el drive-thru o llama para pedir.">Show this list at the counter, read it out at the drive-thru, or call it in below.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band order" id="order"><div class="in">
+  <div>
+    <h2 data-es="Pide por teléfono">Call in your order</h2>
+    <p data-es="Llama y lee esta lista. Pregunta cuándo puede estar listo.">Call and read us this list. Ask when it can be ready.</p>
+    <ul id="summary"></ul>
+    <div id="cost"></div>
+    <div id="mine" hidden><b id="mine-state" role="status"></b><p id="mine-info"></p><p id="mine-add-info"></p><div class="row"><button class="btn" id="mine-add"></button><button class="btn" id="mine-late"></button><button class="btn" id="mine-cancel"></button></div></div>
+  </div>
+  <div class="sheet">
+    <a class="big-call" href="tel:+16617255381" data-call>Call (661) 725-5381</a>
+    <p data-es="¿Estás en una computadora? Marca el número desde tu teléfono.">On a computer? Dial the number from your phone.</p>
+    <div class="pair" id="extras"></div>
+  </div>
+  <form id="form" hidden>
+
+    <div class="pair">
+      <label><span data-es="Nombre">Name</span><input id="o-name" required maxlength="60" autocomplete="name"></label>
+      <label><span data-es="Teléfono">Phone</span><input id="o-phone" type="tel" required maxlength="20" pattern="[\d\s\(\)+.\-]{7,20}" autocomplete="tel"></label>
+    </div>
+    <label><span data-es="Fecha y hora para recoger">Pickup day and time</span><input id="o-when" type="datetime-local" required></label>
+    <label><span data-es="Nota (opcional)">Note (optional)</span><textarea id="o-note" rows="2" maxlength="300"></textarea></label>
+    <button class="btn" data-es="Hacer pedido de prueba">Place demo order</button>
+    <p id="sent" role="status"></p>
+  </form>
+</div></section>
+
+<section class="band party" id="party"><div class="in">
+  <div>
+    <h2 data-es="¿Para un grupo? Que elija el panadero">Feeding a group? Let the baker choose</h2>
+    <p data-es="Dinos cuántas personas son. Calculamos 1.5 donas por persona y la tienda elige el surtido.">Tell us how many people are coming. We figure 1.5 donuts each, and the shop picks the assortment.</p>
+    <label for="people-n" data-es="¿Cuántas personas?">How many people?</label>
+    <div class="step"><button id="less">−</button><input id="people-n" type="number" inputmode="numeric" min="1" max="500" value="20"><button id="more">+</button></div>
+  </div>
+  <div class="sum">
+    <div id="total" aria-live="polite"></div>
+    <p id="dozens"></p>
+    <p id="ask"></p>
+    <div class="row"><button class="btn" id="orderAsk" data-es="Agregar a mi pedido">Add to my order</button><button class="btn" id="copyAsk"></button><a class="btn gold" href="groups.html" data-es="Oficinas y eventos">Offices and events</a><a class="btn gold" href="tel:+16617255381" data-call>Call (661) 725-5381</a></div>
+  </div>
+</div></section>
+
+<section class="band visit" id="visit"><div class="in">
+  <div class="where">
+    <h2 data-shop="street">1213 Cecil Ave</h2>
+    <div>
+      <p><span data-shop="city">Delano, CA 93215</span><br><span id="hours"></span><br><a href="tel:+16617255381" data-shop="phone">(661) 725-5381</a></p>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Fosters+Donuts+1213+Cecil+Ave+Delano+CA+93215" data-es="Abrir en Google Maps">Open in Google Maps</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in"><span class="logo">Foster's Donuts</span><p><span data-shop="street">1213 Cecil Ave</span>, <span data-shop="city">Delano, CA 93215</span></p></div></footer>
+<div class="bar">
+  <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Fosters+Donuts+1213+Cecil+Ave+Delano+CA+93215" data-es="Cómo llegar">Directions</a>
+  <a class="btn" href="tel:+16617255381" data-es="Llamar">Call</a>
+  <a class="btn gold" href="#fill" data-es="Pedir">Order</a>
+</div>
+
+<script src="shop.js"></script>
+<script>
+{
+const shop = Shop.load();
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const $ = id => document.getElementById(id);
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const svg = s => `<svg viewBox="0 0 100 100" aria-hidden="true">${s}</svg>`;
+const dots = (pts, r, fill) => pts.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}"/>`).join('');
+
+/* ---------- Donut drawings ---------- */
+const bar = (right) => svg(`<g transform="rotate(-24 50 50)">
+  <rect x="7" y="32" width="88" height="46" rx="22" fill="#4a152622"/><rect x="6" y="27" width="88" height="46" rx="22" fill="url(#dough)"/>
+  <path d="M29 31c9-2 14 1 22 0s15-1 21 0a18 18 0 0 1 0 36c-8 2-13-1-21 0s-15 1-22 0a18 18 0 0 1 0-36z" fill="url(#maple)"/>
+  ${right === 'choc' ? '<path d="M29 31c9-2 14 1 22 0s15-1 21 0a18 18 0 0 1 0 36c-8 2-13-1-21 0s-15 1-22 0a18 18 0 0 1 0-36z" fill="url(#choc)"/>' : right ? '<path d="M50 31c8 1 15-1 22 0a18 18 0 0 1 0 36c-8 2-13-1-21 0-4-12 3-24-1-36z" fill="url(#choc)"/>' : ''}
+  <path d="M25 41c2-4 6-5 11-5h20" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/></g>`);
+const drawn = [
+  {id:'glazed', en:'Glazed donut', es:'Dona glaseada', art:svg(`
+    <circle cx="51" cy="55" r="42" fill="#4a152622"/><circle cx="50" cy="50" r="42" fill="url(#dough)"/>
+    <path d="M50 11c12-2 20 5 28 11s12 17 11 28-3 21-12 28-16 11-27 11-20-3-28-10-11-17-11-29 4-20 11-28 16-10 28-11z" fill="url(#glaze)"/>
+    <path d="M21 43c4-13 13-20 26-22" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="5" stroke-linecap="round"/>
+    <path d="M78 60c-3 8-8 13-15 16" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="50" cy="50" r="15" fill="#a4601f"/><circle cx="51" cy="52.500" r="11.500" fill="#fff6ec"/>`)},
+  {id:'maple', en:'Maple bar', es:'Barra de maple', art:bar()},
+  {id:'fritter', en:'Apple fritter', es:'Fritter de manzana', art:svg(`
+    <path d="M20 35c2-12 14-15 22-14 7-9 21-7 26 0 11-1 19 8 18 18 9 7 8 20 0 26-1 12-12 18-22 15-8 8-21 7-27 0-12 2-21-6-21-17-9-8-7-22 4-28z" fill="#4a152622"/>
+    <path d="M20 30c2-12 14-15 22-14 7-9 21-7 26 0 11-1 19 8 18 18 9 7 8 20 0 26-1 12-12 18-22 15-8 8-21 7-27 0-12 2-21-6-21-17-9-8-7-22 4-28z" fill="#54200f"/>
+    <path d="M25 32c3-9 13-11 19-9 6-7 17-5 21 1 9-1 15 6 14 13 7 6 6 15 0 20-1 9-10 13-17 11-7 6-16 5-21 0-10 1-16-5-16-13-7-7-6-18 0-23z" fill="#96441f"/>
+    <path d="M27 45c7 1 8 6 14 5M55 27c-1 7 5 9 11 9M61 66c0-7 6-8 12-8M38 67c1-6 7-6 11-4" fill="none" stroke="#6b2a12" stroke-width="3" stroke-linecap="round"/>
+    ${[[38,34,-15],[63,46,20],[47,56,8],[31,57,-25],[70,32,30],[55,72,-10]].map(([x, y, r]) => `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-6" y="-3.500" width="12" height="9" rx="3" fill="#6b2a12"/><rect x="-6" y="-4.500" width="12" height="8.500" rx="3" fill="#e39a45"/></g>`).join('')}
+    <path d="M24 40c3-9 9-13 18-13M57 80" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="3.500" stroke-linecap="round"/>`)},
+  {id:'claw', en:'Bear claw', es:'Garra de oso', art:svg(`
+    <path d="M10 71C8 41 27 22 52 22s42 20 39 47c-1 13-14 14-17 4-2 14-18 15-21 2-3 13-19 12-21-2-4 11-21 11-22-2z" fill="#4a152622"/>
+    <path d="M10 66C8 36 27 17 52 17s42 20 39 47c-1 13-14 14-17 4-2 14-18 15-21 2-3 13-19 12-21-2-4 11-21 11-22-2z" fill="url(#fry)"/>
+    <path d="M18 54c2-19 16-30 33-30s30 11 33 29c-7-6-10 2-16-3s-9 4-16 0-10 5-17 1-10 6-17 3z" fill="url(#glaze)"/>
+    <path d="M32 68l2-13M53 70V56M74 68l-3-13" stroke="#7a3d14" stroke-width="4" stroke-linecap="round"/>
+    ${[[36,38,30],[50,33,-20],[64,38,40],[46,45,70],[59,46,-35]].map(([x, y, r]) => `<ellipse cx="${x}" cy="${y}" rx="5" ry="2.200" fill="#fff0d2" transform="rotate(${r} ${x} ${y})"/>`).join('')}`)},
+  {id:'half', en:'Maple and chocolate bar', es:'Barra de maple y chocolate', art:bar(true)},
+  {id:'roll', en:'Chocolate chip roll', es:'Rollo con chispas de chocolate', art:svg(`
+    <circle cx="51" cy="55" r="42" fill="#4a152622"/><circle cx="50" cy="50" r="42" fill="url(#dough)"/>
+    <path d="M50 50c4-7 13 0 9 8s-20 8-24-3 6-25 20-24 24 14 21 29-19 25-34 21-25-18-22-34 17-29 33-28" fill="none" stroke="#8d4d1c" stroke-width="8" stroke-linecap="round"/>
+    <path d="M50 49c4-7 13 0 9 8s-20 8-24-3 6-25 20-24 24 14 21 29-19 25-34 21-25-18-22-34 17-29 33-28" fill="none" stroke="#ffe2ac" stroke-width="5" stroke-linecap="round"/>
+    ${dots([[30,28],[48,41],[72,38],[66,62],[44,69],[25,55],[80,60],[55,83],[60,18],[14,44]],4,'#431c10')}`)},
+];
+const arts = Object.fromEntries(drawn.map(i => [i.id, i.art]));
+const ring = (icing, extra = '') => svg(`<circle cx="51" cy="55" r="42" fill="#4a152622"/><circle cx="50" cy="50" r="42" fill="url(#dough)"/>
+  <path d="M50 11c12-2 20 5 28 11s12 17 11 28-3 21-12 28-16 11-27 11-20-3-28-10-11-17-11-29 4-20 11-28 16-10 28-11z" fill="${icing}"/>${extra}
+  <path d="M21 43c4-13 13-20 26-22" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="50" cy="50" r="15" fill="#a4601f"/><circle cx="51" cy="52.500" r="11.500" fill="#fff6ec"/>`);
+const around = [[50,20],[66,25],[77,38],[80,54],[74,69],[61,79],[45,80],[30,73],[21,60],[21,45],[29,31],[40,28],[69,46],[66,63],[36,62],[33,46],[57,30],[53,71]];
+arts.chocbar = bar('choc');
+arts.choc = ring('url(#choc)');
+arts.sprinkles = ring('#fffaf3', around.map(([x, y], n) => `<rect x="${x - 4}" y="${y - 1.5}" width="8" height="3" rx="1.500" fill="${['#e5533d','#2f8f5b','#f0a81c','#2f6fb3'][n % 4]}" transform="rotate(${n * 47} ${x} ${y})"/>`).join(''));
+arts.crumb = ring('#e2ab62', dots(around, 4.5, '#c07f36') + dots(around.map(([x, y]) => [x + 4, y - 4]), 3, '#f6d59b'));
+arts.cinnamon = arts.roll.replace(/<circle[^>]*fill="#431c10"\/>/g, '');
+arts.twist = svg(`<g transform="rotate(-24 50 50)"><rect x="6" y="34" width="90" height="44" rx="22" fill="#4a152622"/>${[18,34,50,66,82].map(x => `<ellipse cx="${x}" cy="50" rx="11" ry="23" fill="url(#dough)" stroke="#a4601f" stroke-width="2" transform="rotate(32 ${x} 50)"/><path d="M${x + 5} 35c-5 5-8 11-10 18" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>`).join('')}</g>`);
+arts.buttermilk = svg(`<g transform="rotate(18 50 50)"><rect x="25" y="11" width="54" height="84" rx="24" fill="#4a152622"/><rect x="23" y="7" width="54" height="84" rx="24" fill="url(#dough)"/>
+  <path d="M50 13c-5 12 3 20-1 32s4 24 0 40" fill="none" stroke="#8a4a1a" stroke-width="7" stroke-linecap="round"/><path d="M50 24c-3 9 2 14-1 23s3 17 1 27" fill="none" stroke="#ffe2a0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M32 24c-3 9-3 18-2 27M68 58c0 8-2 14-5 19" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/></g>`);
+const menu = shop.menu.map(i => ({...i, en: i.en || i.es, es: i.es || i.en, art: arts[i.look] || arts.glazed}));
+const items = menu.some(i => i.on) ? menu.filter(i => i.on) : menu;
+const by = Object.fromEntries(menu.map(i => [i.id, i]));
+const sold = id => items.some(i => i.id === id) ? id : items[0].id; // stand-in when something is off the menu
+const extras = shop.extras.filter(x => x.on).map(x => ({...x, en: x.en || x.es, es: x.es || x.en}));
+
+// Ready-made dozens: how many of each donut
+const sets = [
+  {en:'Office dozen', es:'Docena para la oficina', den:'A bit of everything for the break room', des:'Un poco de todo para compartir en el trabajo', mix:{glazed:4, maple:3, chocbar:2, claw:1, roll:1, fritter:1}},
+  {en:'After the game', es:'Después del partido', den:'Easy favorites for a hungry team', des:'Favoritas para un equipo con hambre', mix:{glazed:6, maple:3, chocbar:3}},
+  {en:'Sunday with family', es:'Domingo en familia', den:'Bigger pastries to share at the table', des:'Piezas grandes para compartir en la mesa', mix:{fritter:3, claw:3, glazed:4, roll:2}},
+];
+sets.push(
+  {en:'Birthday box', es:'Caja de cumpleaños', den:'Sweet picks for candles and a crowd', des:'Dulces para las velitas y los invitados', mix:{glazed:5, chocbar:4, roll:3}},
+  {en:'Church or school morning', es:'Mañana de iglesia o escuela', den:'Simple favorites that are easy to pass around', des:'Favoritas sencillas, fáciles de repartir', mix:{glazed:8, maple:4}},
+);
+// Seasonal boxes. The one for today's date shows first. until = month * 100 + day.
+const seasons = [
+  {until:106, en:"New Year's box", es:'Caja de Año Nuevo', den:'Start the year with something sweet', des:'Empieza el año con algo dulce', mix:{glazed:5, fritter:3, chocbar:4}},
+  {until:214, en:"Valentine's box", es:'Caja de San Valentín', den:'Extra chocolate, made to share', des:'Más chocolate, para compartir', mix:{chocbar:6, roll:4, glazed:2}},
+  {until:430, en:'Spring morning box', es:'Caja de primavera', den:'A light mix for the weekend', des:'Una mezcla ligera para el fin de semana', mix:{glazed:7, maple:3, claw:2}},
+  {until:615, en:'Graduation box', es:'Caja de graduación', den:'For the graduate and the whole family', des:'Para el graduado y toda la familia', mix:{glazed:4, chocbar:4, maple:2, fritter:2}},
+  {until:831, en:'Summer box', es:'Caja de verano', den:'For road trips and days off', des:'Para viajes y días libres', mix:{glazed:6, roll:3, maple:3}},
+  {until:1015, en:'Harvest season box', es:'Caja de la cosecha', den:'Hearty picks for early mornings', des:'Piezas grandes para madrugar', mix:{fritter:4, claw:4, maple:4}},
+  {until:1102, en:'Halloween and Día de los Muertos box', es:'Caja de Halloween y Día de los Muertos', den:'Chocolate and maple for a cool night', des:'Chocolate y maple para una noche fresca', mix:{chocbar:5, roll:4, maple:3}},
+  {until:1130, en:'Thanksgiving box', es:'Caja de Acción de Gracias', den:'Apple and maple before the big meal', des:'Manzana y maple antes de la gran comida', mix:{fritter:5, maple:5, glazed:2}},
+  {until:1225, en:'Christmas and Las Posadas box', es:'Caja de Navidad y Las Posadas', den:'A full mix for a full house', des:'Un surtido completo para la casa llena', mix:{fritter:3, chocbar:3, glazed:3, claw:2, roll:1}},
+];
+const seasonFor = md => seasons.find(x => md <= x.until) || seasons[0];
+{ const d = new Date(); sets.unshift({...seasonFor((d.getMonth() + 1) * 100 + d.getDate()), now:true}); }
+const planFor = n => { const total = Math.ceil(n * 1.5), doz = Math.ceil(total / 12); return {total, doz, extra: doz * 12 - total}; };
+const people = () => Math.min(500, Math.max(1, Math.round(+$('people-n').value) || 1));
+function plan() {
+  const n = people(), {total, doz, extra} = planFor(n);
+  $('total').textContent = t(`${total} donuts`, `${total} donas`);
+  const es = doz === 1 ? 'docena' : 'docenas';
+  $('dozens').textContent = extra
+    ? t(`Round up to ${doz} dozen and you'll have ${extra} extra.`, `Si pides ${doz} ${es}, te sobran ${extra}.`)
+    : t(`That's exactly ${doz} dozen.`, `Son exactamente ${doz} ${es}.`);
+  $('ask').textContent = t(`“Hi, I'd like a baker's choice assortment for ${n} ${n === 1 ? 'person' : 'people'}, about ${total} donuts. When could you have it ready?”`, `“Hola, quisiera un surtido a elección del panadero para ${n} ${n === 1 ? 'persona' : 'personas'}, unas ${total} donas. ¿Para cuándo lo tendrían listo?”`);
+  $('copyAsk').textContent = t('Copy this request', 'Copiar este pedido');
+  $('less').setAttribute('aria-label', t('Fewer people', 'Menos personas'));
+  $('more').setAttribute('aria-label', t('More people', 'Más personas'));
+}
+
+/* ---------- State ---------- */
+// box is the one being filled; boxes are the ones already packed.
+const MAX_BOXES = 20;
+let box = [], boxes = [], lang = 'en', peeking = false;
+try {
+  const saved = JSON.parse(localStorage.getItem('fosters-box'));
+  if (Array.isArray(saved)) box = saved.filter(i => items.some(x => x.id === i)).slice(0, 12);
+  const packed = JSON.parse(localStorage.getItem('fosters-boxes'));
+  if (Array.isArray(packed)) boxes = packed.filter(Array.isArray).map(b => b.filter(i => items.some(x => x.id === i)).slice(0, 12)).filter(b => b.length).slice(0, MAX_BOXES - 1);
+  if (localStorage.getItem('lang') === 'es') lang = 'es';
+} catch {}
+const t = (en, es) => lang === 'es' ? es : en;
+const count = (list, l) => items.map(i => [i[l], list.filter(b => b === i.id).length]).filter(r => r[1]);
+
+/* ---------- The day ---------- */
+// hour, sky top, sky bottom, mountains, hills, field, shop wall
+const sky = [
+  [0,    '#160d33','#3b1f5c','#2f1c52','#241541','#1b1033','#5d3a70'],
+  [4.5,  '#1d1240','#54296a','#3a2160','#2b184a','#20123a','#6b4179'],
+  [5.8,  '#f59ab6','#ffcf96','#c57ba0','#94587d','#6d5a45','#ffd9e2'],
+  [8,    '#8fd3f0','#ffe6c6','#b3b9da','#8dab76','#6d9c52','#fff0f3'],
+  [12,   '#66c1ec','#d2f0fb','#a9b8d9','#82a96c','#5f9a4c','#fff5f7'],
+  [16.5, '#86cbea','#ffeabb','#b9b3d1','#94a566','#77964a','#fff0e6'],
+  [18.4, '#f788a4','#ffbe6a','#a85f8d','#7d4a70','#5c4a48','#ffd0c4'],
+  [18.8, '#5a2b66','#94466e','#6d3a72','#4d2a5f','#3a2850','#b0788f'],
+  [19.8, '#2f1a56','#6b2f6d','#452563','#30194e','#241340','#7a4a7c'],
+  [21.5, '#160d33','#3b1f5c','#2f1c52','#241541','#1b1033','#5d3a70'],
+  [24,   '#160d33','#3b1f5c','#2f1c52','#241541','#1b1033','#5d3a70'],
+].map(([h, ...c]) => [h, ...c.map(x => [1, 3, 5].map(i => parseInt(x.slice(i, i + 2), 16)))]);
+const lum = c => c.map(v => (v /= 255) <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4).reduce((a, v, i) => a + v * [.2126, .7152, .0722][i], 0);
+const contrast = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); };
+const colorsAt = h => {
+  const n = sky.findIndex(k => k[0] > h), a = sky[n - 1], b = sky[n], f = (h - a[0]) / (b[0] - a[0]);
+  return a.slice(1).map((c, i) => c.map((v, j) => Math.round(v + (b[i + 1][j] - v) * f)));
+};
+const white = [255, 255, 255], dark = [42, 11, 24];
+const textOn = c => { const low = x => Math.min(contrast(x, c[0]), contrast(x, c[1])); return low(white) > low(dark) ? white : dark; };
+
+// from hour, jump-to hour, donut, names, lines
+const late = {pick:'maple', en:['Late shift', "Late shift? We're still open.", 'The town is asleep. The lights are on.'], es:['Turno de noche', '¿Turno de noche? Seguimos abiertos.', 'El pueblo duerme. Aquí hay luz.'], night:true};
+const parts = [
+  {from:0,  ...late},
+  {from:4,  to:5,  pick:'maple', en:['Early shift', "Heading to work early? Coffee's on.", 'Take a maple bar with you from the drive-thru.'], es:['Turno temprano', '¿Vas temprano al trabajo? Ya hay café.', 'Llévate una barra de maple en el drive-thru.']},
+  {from:7,  to:9,  pick:'glazed', en:['Morning', 'Good morning, Delano.', 'First time here? Start with a classic glazed.'], es:['La mañana', 'Buenos días, Delano.', '¿Primera vez? Empieza con una glaseada clásica.']},
+  {from:11, to:13, pick:'chocbar', en:['Midday', 'You had lunch. Now dessert.', 'A chocolate bar finishes it off.'], es:['Mediodía', 'Ya comiste. Ahora el postre.', 'Una barra de chocolate para terminar bien.']},
+  {from:15, to:16, pick:'roll', en:['After school', "School's out. Bring the team.", 'A chocolate chip roll is easy to share.'], es:['Después de clases', 'Terminaron las clases. Trae al equipo.', 'Un rollo con chispas es fácil de compartir.']},
+  {from:18, to:20, pick:'claw', en:['Evening', 'Bring something sweet home tonight.', 'A bear claw goes well with the last coffee.'], es:['La noche', 'Lleva algo dulce a casa.', 'Una garra de oso va bien con el último café.']},
+  {from:22, to:23, ...late},
+];
+parts.forEach(p => {
+  p.pick = sold(p.pick);
+  if (p.night && !shop.allDay) { p.en = ['Late night', 'Craving something sweet?', 'Check our hours below before you come by.']; p.es = ['Noche', '¿Se te antoja algo dulce?', 'Revisa el horario antes de venir.']; }
+});
+const partAt = h => parts.findLast(p => h >= p.from);
+const clock = h => { const m = Math.floor(h * 60 + 1e-6) % 1440, H = Math.floor(m / 60); return `${H % 12 || 12}:${String(m % 60).padStart(2, '0')} ${H < 12 ? 'am' : 'pm'}`; };
+const delano = () => { const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', {timeZone:'America/Los_Angeles', hour:'numeric', minute:'numeric', hourCycle:'h23'}).formatToParts(new Date()).map(x => [x.type, +x.value])); return p.hour + p.minute / 60; };
+
+// The dial: a glazed donut with 24 chocolate marks, one for each hour. Turning it clockwise moves time forward.
+const blob = (r, w, k) => 'M' + Array.from({length:72}, (_, i) => { const a = i * Math.PI / 36, q = r + w * Math.sin(a * k) + w * .7 * Math.sin(a * (k - 4) + 2); return `${(q * Math.cos(a)).toFixed(1)} ${(q * Math.sin(a)).toFixed(1)}`; }).join('L') + 'z';
+$('dial').innerHTML = `<svg viewBox="-300 -300 600 600" aria-hidden="true">
+  <circle cx="6" cy="16" r="280" fill="#2a0b18" opacity=".22"/>
+  <g id="spin"><circle r="280" fill="url(#dough)"/>
+    <path d="${blob(247, 6, 11)}" fill="#a9651f" transform="translate(0 5)"/><path d="${blob(246, 6, 11)}" fill="url(#icing)"/>
+    ${Array.from({length:24}, (_, h) => `<rect transform="rotate(${-15 * h})" x="${h % 6 ? -5 : -8}" y="-226" width="${h % 6 ? 10 : 16}" height="${h % 6 ? 30 : 54}" rx="${h % 6 ? 5 : 8}" fill="#5a2a17"/>`).join('')}
+    ${[['12 am', 0], ['6 am', 6], ['noon', 12], ['6 pm', 18]].map(([s, h]) => `<text transform="rotate(${-15 * h})" y="-255" text-anchor="middle" font-size="21" font-weight="700" fill="#4a1526">${s}</text>`).join('')}
+  </g>
+  <path d="M-196-96A220 220 0 0 1-70-206" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="20" stroke-linecap="round"/><path d="M190 110A220 220 0 0 1 120 184" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="14" stroke-linecap="round"/>
+  <circle r="112" fill="#a4601f"/><circle cy="4" r="104" fill="#4a1526"/>
+  <text id="clock" y="19" text-anchor="middle" fill="#fff" textLength="0"></text>
+  <path d="M-17-298h34L0-262z" fill="#ffd35c" stroke="#4a1526" stroke-width="5" stroke-linejoin="round"/></svg>`;
+$('clock').removeAttribute('textLength');
+
+// Drawn valley, with the shop drawn from a photo of the storefront
+$('valley').innerHTML = `<svg viewBox="0 0 1600 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <path d="M0 190C90 150 130 90 210 110s110 40 190-10 120-60 200-20 130 60 220 10 130-70 220-30 150 60 240 20 170-60 320 10v320H0z" fill="var(--c2)"/>
+  <path d="M0 240c200-60 380-40 560-10s360 30 560-10 340-20 480 10v170H0z" fill="var(--c3)"/>
+  <path d="M0 280c400-40 1200-40 1600 0v120H0z" fill="var(--c4)"/>
+  <g stroke="var(--c3)" stroke-width="7" stroke-linecap="round" opacity=".8">${Array.from({length:23}, (_, i) => `<path d="M${800 + (i - 11) * 56} 268L${800 + (i - 11) * 190} 400"/>`).join('')}</g>
+  <path d="M0 366h1600v34H0z" fill="#3a2a40"/><path d="M0 383h1600" stroke="#ffd35c" stroke-width="4" stroke-dasharray="44 34"/>
+  <g id="grow"></g>
+  <g transform="translate(610 206)">
+    <path d="M0 64h380v96H0z" fill="var(--c5)"/><path d="M0 134h232v26H0z" fill="#fff" opacity=".35"/>
+    <path d="M22 0h336l32 68H-10z" fill="#d9604f"/>
+    <path d="M16 13h348M10 26h360M4 39h372M-2 52h384" stroke="#b3483c" stroke-width="3"/><path d="M-10 62h400v8H-10z" fill="#f0803a"/>
+    <path d="M12 76h40v58H12zM56 76h40v58H56zM132 76h46v58h-46zM182 76h46v58h-46z" class="win"/><path d="M100 76h28v84h-28z" class="win"/>
+    <path d="M98 74h32v86h-4V78h-24v82h-4z" fill="#3b2a30"/>
+    <rect x="292" y="84" width="38" height="76" fill="#ee7f45"/><circle cx="323" cy="124" r="3" fill="#7a3216"/>
+    <rect x="138" y="82" width="34" height="16" rx="3" fill="#2a1a4a"/><text x="155" y="95" text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-weight="700" font-size="12" fill="#ff6a5e">OPEN</text>
+    <rect x="16" y="82" width="32" height="26" rx="3" fill="#2a1a4a"/><text text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-weight="700" font-size="10" fill="#ffd35c"><tspan x="32" y="93">OPEN</tspan><tspan x="32" y="104">24 HR</tspan></text>
+    <path d="M132 8h226v44H132z" fill="#ee7f45"/><path d="M138 13h214v34H138z" class="lit"/>
+    <text x="245" y="39" text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-weight="700" font-size="24" textLength="194" lengthAdjust="spacingAndGlyphs" fill="#4a2416">FOSTER'S DONUTS</text>
+    <g id="deck"></g>
+  </g>
+  ${[['a','#2f7f9e','#22627b'],['b','#f4f0ea','#cfc6bb'],['c','#c8423a','#962e28']].map(([k, body, low]) => `<g class="car ${k}"><g transform="translate(0 338)">
+    <path class="beam" d="M118 24l170-14v44L118 32z" fill="url(#beam)"/>
+    <path d="M4 40V26q0-8 9-9l14-2L43 2q3-2 8-2h27q6 0 10 4l13 12 13 3q8 2 8 10v11z" fill="${body}"/><path d="M4 32h118v8H4z" fill="${low}"/>
+    <path d="M35 15L47 5h13v10zM65 5h13q4 0 6 2l9 8H65z" fill="#223a4c"/><path d="M116 21h6v7h-6z" fill="#ffe9a0"/><path d="M4 21h5v8H4z" fill="#ff5a4e"/>
+    <g fill="#1c1420"><circle cx="30" cy="40" r="11"/><circle cx="96" cy="40" r="11"/></g><g fill="#b9b3bd"><circle cx="30" cy="40" r="5"/><circle cx="96" cy="40" r="5"/></g></g></g>`).join('')}
+  <g class="fog"><path d="M-120 250q200-46 420-14t430-10 420 14 570-20v90q-300 34-620 8t-600 12-620-6z" fill="url(#mist)"/><path d="M-120 316q260-40 520-8t520-12 800 10v110H-120z" fill="url(#mist)"/></g>
+</svg><style>.win{fill:color-mix(in srgb,#ffe07a calc(var(--n,0)*100%),#bfe3f0)}.lit{fill:color-mix(in srgb,#ffe68a calc(var(--n,0)*100%),#f6b92f)}</style>`;
+
+/* ---------- Seasons ----------
+   Preview any date and hour with a link such as index.html#date-1031 or #date-0115-hour-7 */
+const asked = {date: location.hash.match(/date-(\d{4})/)?.[1], hour: location.hash.match(/hour-(\d{1,2})/)?.[1]};
+const today = asked.date ? +asked.date : +new Intl.DateTimeFormat('en-US', {timeZone:'America/Los_Angeles', month:'2-digit', day:'2-digit'}).format(new Date()).replace('/', '');
+const during = (a, b) => a <= b ? today >= a && today <= b : today >= a || today <= b;
+const along = (n, draw) => Array.from({length:n}, (_, i) => draw(-4 + i * 388 / (n - 1), i)).join(''); // spaced along the roof edge
+const foggy = during(1115, 220);
+if (during(1201, 106)) { // string lights
+  const c = ['#ff5a4e','#ffd35c','#5fd08a','#6cc4ff'];
+  $('deck').innerHTML = `<path d="${along(9, (x, i) => i ? `Q${x - 24} 88 ${x} 71` : `M${x} 71`)}" fill="none" stroke="#2b3b2c" stroke-width="2"/>`
+    + along(33, (x, i) => `<circle class="bulb" cx="${x}" cy="${71 + 8 * Math.sin((i % 4) * Math.PI / 4)}" r="4.500" fill="${c[i % 4]}" style="animation-delay:-${i * .7 % 2.4}s"/>`)
+    + `<g transform="translate(311 106)"><circle r="13" fill="none" stroke="#2f7a45" stroke-width="7"/><path d="M-7 12L0 8l7 4v8l-7-4-7 4z" fill="#ff5a4e"/></g>`;
+} else if (during(210, 320)) { // almond trees in bloom
+  $('grow').innerHTML = [[470,1],[1100,1],[360,.8],[1215,.85],[250,.7],[1330,.7]].map(([x, z]) => `<g transform="translate(${x} 352) scale(${z})"><path d="M-5 0l2-60h8l2 60zM0-50l-26-30M2-50l26-28" fill="#6b4a3c" stroke="#6b4a3c" stroke-width="6"/><circle cx="-28" cy="-92" r="30" fill="#f7bccd"/><circle cx="28" cy="-90" r="32" fill="#fbd0dc"/><circle cy="-116" r="36" fill="#ffe3ea"/></g>`).join('')
+    + Array.from({length:22}, (_, i) => `<ellipse class="petal" cx="${330 + i * 47}" cy="110" rx="5" ry="3" fill="#ffe3ea" style="animation-delay:-${i * 2.3 % 9}s"/>`).join('');
+} else if (during(625, 705)) { // Fourth of July bunting
+  $('deck').innerHTML = along(9, (x, i) => i < 8 ? `<path d="M${x} 71h48a24 20 0 0 1-48 0z" fill="#c8323a"/><path d="M${x + 8} 71h32a16 13 0 0 1-32 0z" fill="#fff"/><path d="M${x + 16} 71h16a8 7 0 0 1-16 0z" fill="#2b4a9b"/>` : '');
+} else if (during(815, 1015)) { // table grape harvest
+  const bunch = (x, y) => [[0,0],[9,0],[18,0],[4,8],[13,8],[9,16]].map(([a, b]) => `<circle cx="${x + a}" cy="${y + b}" r="5.500" fill="#6b3a86"/>`).join('');
+  $('grow').innerHTML = [440,505,1040,1105].map(x => `<g transform="translate(${x} 322)">${bunch(4,-8)}${bunch(28,-10)}<path d="M0 6h56v26H0z" fill="#c98f4e"/><path d="M0 14h56M0 23h56" stroke="#96622d" stroke-width="2.500"/></g>`).join('');
+} else if (during(1016, 1102)) { // papel picado and marigolds
+  const c = ['#e2438d','#f28c28','#7a3fa0','#2fa6a0','#ffd35c'];
+  $('deck').innerHTML = along(17, (x, i) => i < 16 ? `<path d="M${x} 71h22v18l-3.700 4-3.700-4-3.700 4-3.700-4-3.700 4-3.500-4z" fill="${c[i % 5]}"/><circle cx="${x + 11}" cy="80" r="3" fill="#fff" opacity=".75"/>` : '');
+  $('grow').innerHTML = Array.from({length:26}, (_, i) => `<circle cx="${i < 13 ? 330 + i * 21 : 1010 + (i - 13) * 21}" cy="${352 + i % 2 * 7}" r="8" fill="${i % 3 ? '#f28c28' : '#ffb52e'}"/>`).join('');
+}
+const mug = `<svg class="mug" viewBox="0 0 100 120" aria-hidden="true">${[34,50,66].map(x => `<path class="steam" d="M${x} 52q-9-9 0-18t0-18" fill="none" stroke="#b9a7b4" stroke-width="5" stroke-linecap="round"/>`).join('')}<path d="M78 70h8a13 13 0 0 1 0 27h-9" fill="none" stroke="#a83a2c" stroke-width="7"/><path d="M20 58h60v40q0 14-14 14H34q-14 0-14-14z" fill="#d9604f"/><ellipse cx="50" cy="59" rx="30" ry="7" fill="#4a2416"/></svg>`;
+
+let hour = 12, live = true, part = null;
+function setHour(h) {
+  hour = ((h % 24) + 24) % 24;
+  const day = $('day'), c = colorsAt(hour), rgb = x => `rgb(${x})`;
+  ['--s1','--s2','--c2','--c3','--c4','--c5'].forEach((k, i) => day.style.setProperty(k, rgb(c[i])));
+  day.style.setProperty('--on', rgb(textOn(c)));
+  const night = Math.min(1, Math.max(0, hour < 12 ? (6 - hour) / 1.3 : (hour - 18.4) / 1.3));
+  day.style.setProperty('--n', night);
+  document.body.classList.toggle('night', night > .5);
+  // Valley fog on winter mornings; the most cars before work, the fewest overnight
+  const ramp = (a, b) => Math.min(1, Math.max(0, (hour - a) / (b - a)));
+  day.style.setProperty('--fog', foggy ? Math.min(ramp(3.5, 5.5), 1 - ramp(8.5, 11)).toFixed(3) : 0);
+  const cars = hour >= 5 && hour < 10 ? 3 : hour >= 10 && hour < 22 ? 2 : 1;
+  document.querySelectorAll('.car').forEach((c, i) => c.style.opacity = i < cars ? 1 : 0);
+  const small = innerWidth <= 860, a = (hour - 12) * Math.PI / 12, W = day.clientWidth, H = day.clientHeight;
+  const place = (el, x, y) => el.style.transform = `translate(${W * x}px,${H * y}px) translate(-50%,-50%)`;
+  place($('sun'), .5 + .42 * Math.sin(a), (small ? .72 : .66) - (small ? .4 : .5) * Math.cos(a));
+  place($('moon'), (small ? .5 : .64) - (small ? .4 : .12) * Math.sin(a), (small ? .72 : .66) + (small ? .42 : .52) * Math.cos(a));
+  $('spin').setAttribute('transform', `rotate(${hour * 15})`);
+  $('clock').textContent = clock(hour);
+  $('dial').setAttribute('aria-valuenow', Math.floor(hour * 60 + 1e-6) % 1440);
+  const p = partAt(hour);
+  if (p !== part) { part = p; showPart(); }
+  $('dial').setAttribute('aria-valuetext', `${clock(hour)}, ${p[lang][0]}`);
+}
+function showPart() {
+  const p = part;
+  $('pick').innerHTML = by[p.pick].art + (p.from === 4 || p.from === 7 ? mug : '');
+  $('line').textContent = p[lang][1];
+  $('more-line').textContent = p[lang][2];
+  $('secret').hidden = true;
+  pickButton(); jumps();
+}
+function pickButton() {
+  $('addPick').textContent = t('Add to my box', 'Agregar a mi caja');
+}
+function jumps() {
+  $('jump').innerHTML = `<button data-go="now" aria-pressed="${live}">${t('Now', 'Ahora')}<span>${t('Delano time', 'Hora de Delano')}</span></button>`
+    + parts.filter(p => p.to).map(p => `<button data-go="${p.to}" aria-pressed="${!live && (p === part || (p.night && part.night)) }">${p[lang][0]}<span>${clock(p.to).replace(':00', '')}</span></button>`).join('');
+}
+let frame = 0;
+function glide(to, ms = 1100) {
+  cancelAnimationFrame(frame);
+  const from = hour, d = ((to - from + 36) % 24) - 12, t0 = performance.now();
+  if (calm) return setHour(to);
+  const step = now => { const k = Math.min(1, (now - t0) / ms), e = 1 - (1 - k) ** 3; setHour(k < 1 ? from + d * e : to); if (k < 1) frame = requestAnimationFrame(step); };
+  frame = requestAnimationFrame(step);
+}
+const leaveNow = () => { cancelAnimationFrame(frame); if (live) { live = false; jumps(); } };
+{
+  const dial = $('dial'); let last = null, speed = 0, when = 0;
+  const angle = e => { const r = dial.getBoundingClientRect(); return Math.atan2(e.clientY - r.top - r.height / 2, e.clientX - r.left - r.width / 2) * 12 / Math.PI; };
+  dial.onpointerdown = e => { leaveNow(); last = angle(e); speed = 0; dial.setPointerCapture(e.pointerId); };
+  dial.onpointermove = e => {
+    if (last === null) return;
+    const a = angle(e), d = ((a - last + 36) % 24) - 12, now = performance.now();
+    last = a; speed = d / Math.max(8, now - when); when = now; setHour(hour + d);
+  };
+  const stop = () => {
+    if (last === null) return; last = null;
+    if (calm || performance.now() - when > 60) return;
+    speed = Math.max(-.02, Math.min(.02, speed));
+    const coast = () => { speed *= .95; setHour(hour + speed * 16); if (Math.abs(speed) > .0002) frame = requestAnimationFrame(coast); };
+    frame = requestAnimationFrame(coast);
+  };
+  dial.onpointerup = dial.onpointercancel = stop;
+  dial.onkeydown = e => {
+    const to = {ArrowRight:hour + .25, ArrowUp:hour + .25, ArrowLeft:hour - .25, ArrowDown:hour - .25, PageUp:hour + 1, PageDown:hour - 1, Home:0, End:23.75}[e.key];
+    if (to === undefined) return; e.preventDefault(); leaveNow(); setHour(to);
+  };
+}
+$('jump').onclick = e => {
+  const b = e.target.closest('[data-go]'); if (!b) return;
+  const go = b.dataset.go; live = go === 'now'; glide(live ? delano() : +go); jumps();
+  $('jump').querySelector(`[data-go="${go}"]`).focus({preventScroll:true});
+};
+setInterval(() => { if (live) setHour(delano()); }, 30000);
+addEventListener('resize', () => setHour(hour));
+
+/* ---------- The box ---------- */
+function draw() {
+  try { localStorage.setItem('fosters-box', JSON.stringify(box)); localStorage.setItem('fosters-boxes', JSON.stringify(boxes)); localStorage.setItem('lang', lang); } catch {}
+  const full = box.length >= 12, shut = full && !peeking, left = 12 - box.length;
+  $('slots').innerHTML = Array.from({length:12}, (_, n) => box[n]
+    ? `<button data-n="${n}" aria-label="${t('Remove','Quitar')} ${esc(by[box[n]][lang])}">${by[box[n]].art}</button>`
+    : `<button disabled aria-label="${t('Empty space','Espacio vacío')}"></button>`).join('');
+  $('slots').inert = shut;
+  $('box').classList.toggle('shut', shut);
+  $('peek').hidden = !full || (shut && roomFor());
+  $('peek').textContent = shut ? t('Open the box', 'Abrir la caja') : t('Done with this box', 'Listo con esta caja');
+  $('count').textContent = full ? (roomFor() ? (peeking ? t('This box is full. Take one out to swap it.', 'Esta caja está llena. Quita una para cambiarla.') : t(`Box ${boxes.length + 1} is full. Packing it up...`, `La caja ${boxes.length + 1} está llena. Empacando...`)) : t(`That's ${MAX_BOXES} boxes. For more, call ${shop.phone}.`, `Son ${MAX_BOXES} cajas. Para más, llama al ${shop.phone}.`))
+    : box.length ? t(`Room for ${left} more. Tap a donut in the box to take it out.`, `Caben ${left} más. Toca una dona de la caja para quitarla.`)
+    : boxes.length ? t(`Box ${boxes.length} is packed. Here's box ${boxes.length + 1}: keep tapping, or call it in.`, `La caja ${boxes.length} está empacada. Aquí está la caja ${boxes.length + 1}: sigue tocando o llama para pedir.`)
+    : t('Your box is empty. It holds 12.', 'Tu caja está vacía. Caben 12.');
+  $('next').hidden = !shop.orders || !(boxes.length || box.length);
+  $('go-order').textContent = boxes.length ? t(`Call in this order (${boxes.flat().length + box.length} donuts)`, `Pedir por teléfono (${boxes.flat().length + box.length} donas)`) : t('Call in this order', 'Pedir por teléfono');
+  $('packed').innerHTML = boxes.map((b, n) => { const k = t(`Box ${n + 1}`, `Caja ${n + 1}`); return `<div><b>${k}: ${b.length} ${b.length === 1 ? t('donut', 'dona') : t('donuts', 'donas')}</b><div class="mini">${b.map(id => by[id].art).join('')}</div><div class="row">${roomFor() ? `<button data-again="${n}" aria-label="${t('Add another', 'Agregar otra')} ${k}">${t('One more like this', 'Otra igual')}</button>` : ''}<button data-edit="${n}" aria-label="${t('Change', 'Cambiar')} ${k}">${t('Change', 'Cambiar')}</button><button data-toss="${n}" aria-label="${t('Remove', 'Quitar')} ${k}">${t('Remove', 'Quitar')}</button></div></div>`;}).join('');
+  summary();
+  $('list').innerHTML = lines(lang).map(([n, c]) => `<li><span>${esc(n)}</span><span>${c}</span></li>`).join('');
+  $('copy').disabled = !lines(lang).length; $('clear').disabled = !box.length;
+  if (note) $('count').textContent += ' ' + note;
+  pickButton();
+  drawLeft();
+  settle();
+}
+// Slide a donut from where it was tapped into its place in the box
+function fly(n, from, delay = 0) {
+  const el = $('slots').children[n]?.firstElementChild; if (!el || calm) return;
+  const b = el.getBoundingClientRect(), a = from?.getBoundingClientRect();
+  const x = a ? a.left + a.width / 2 - b.left - b.width / 2 : 0, y = a ? a.top + a.height / 2 - b.top - b.height / 2 : -160;
+  el.animate([{transform:`translate(${x}px,${y}px) scale(${a ? a.width / b.width : 1.2}) rotate(-60deg)`, opacity:a ? 1 : 0}, {transform:'none', opacity:1}], {duration:480, delay, easing:'cubic-bezier(.3,1.25,.5,1)', fill:'backwards'});
+}
+// ----- What's left. Pickups later than the shop's stock window are baked fresh, so they have no limit. -----
+const usesStock = () => { const w = new Date($('o-when').value); return !(w - Date.now() >= shop.rules.stockHours * 3600000); };
+const inBoxes = id => [...boxes.flat(), ...box].filter(x => x === id).length;
+const totalIn = () => boxes.flat().length + box.length + (party?.total || 0);
+const left = id => !usesStock() ? Infinity : by[id] ? Math.max(0, Math.min(Shop.free(id) - inBoxes(id), Shop.freeTotal() - totalIn())) : Math.max(0, Shop.free(id) - (counts[id] || 0));
+const orderIds = () => { const o = {}; [...boxes.flat(), ...box].forEach(i => o[i] = (o[i] || 0) + 1); extras.forEach(x => { if (counts[x.id]) o[x.id] = counts[x.id]; }); return o; };
+let note = ''; // tells people when a ready-made dozen had to change
+function mixFor(mix) {
+  const out = [], room = Object.fromEntries(items.map(i => [i.id, left(i.id)])), most = Math.min(12, usesStock() ? Shop.freeTotal() - totalIn() : 12);
+  const take = id => { if (out.length < most && room[id] > 0) { out.push(id); room[id]--; return true; } };
+  let missing = 0;
+  Object.entries(mix).forEach(([id, n]) => { for (let i = 0; i < n; i++) if (!take(sold(id))) missing++; });
+  for (let i = 0; i < missing; i++) { const id = items.map(x => x.id).sort((a, b) => room[b] - room[a])[0]; if (!take(id)) break; }
+  note = !missing ? '' : out.length === 12 ? t('We swapped in what we have right now.', 'Cambiamos algunas por lo que hay ahora.') : t("That's all we have right now.", 'Es todo lo que hay por ahora.');
+  return out;
+}
+// What the order needs that the shop doesn't have
+function shortage() {
+  if (!usesStock()) return;
+  const need = orderIds();
+  for (const [id, n] of Object.entries(need)) { const free = by[id] ? Math.min(Shop.free(id), Shop.freeTotal()) : Shop.free(id), name = (by[id] || extras.find(x => x.id === id))[lang]; if (n > free) return t(`We don't have enough of these right now: ${name}. Take some out, or choose a later pickup.`, `No hay suficientes por ahora: ${name}. Quita algunas o elige otra hora más tarde.`); }
+  if (totalIn() > Shop.freeTotal()) return t(`We don't have that many ready right now. Choose a later pickup, or call ${shop.phone}.`, `No tenemos tantas listas por ahora. Elige otra hora más tarde o llama al ${shop.phone}.`);
+}
+function drawLeft() {
+  document.querySelectorAll('#items [data-left]').forEach(e => { const n = left(e.dataset.left); e.textContent = shop.fresh[e.dataset.left] === 'now' ? t('Fresh now', 'Recién hecha') : shop.fresh[e.dataset.left] === 'low' ? t('Going fast', 'Quedan pocas') : n <= 0 ? (inBoxes(e.dataset.left) ? t('No more left', 'Ya no hay más') : t('Sold out right now', 'Agotada por ahora')) : n <= 12 ? t('Going fast', 'Quedan pocas') : ''; e.parentElement.disabled = n <= 0; });
+  document.querySelectorAll('#items [data-more]').forEach(b => { const n = left(b.dataset.more); b.disabled = n <= 0; if (n <= 0 && !counts[b.dataset.more]) b.querySelector('[data-got]').textContent = t('Sold out right now', 'Agotado por ahora'); });
+  $('addPick').disabled = part && left(part.pick) <= 0;
+  if (part && left(part.pick) <= 0) $('addPick').textContent = t('Sold out right now', 'Agotada por ahora');
+  document.querySelectorAll('#packed [data-again]').forEach(b => { const c = {}; boxes[+b.dataset.again].forEach(i => c[i] = (c[i] || 0) + 1); b.hidden = Object.entries(c).some(([i, n]) => left(i) < n) || (usesStock() && Shop.freeTotal() - totalIn() < boxes[+b.dataset.again].length); });
+}
+let closing = 0;
+function settle() {
+  clearTimeout(closing);
+  if (box.length < 12 || peeking || !roomFor()) return;
+  closing = setTimeout(async () => {
+    const full = box, slide = (frames, ms) => { if (!calm) $('box').animate(frames, {duration: ms, easing: 'ease-in-out'}); return new Promise(r => setTimeout(r, calm ? 0 : ms)); };
+    await slide([{transform: 'none', opacity: 1}, {transform: 'translateY(60px) scale(.45)', opacity: 0}], 380);
+    if (box !== full || peeking) return; // someone kept tapping while it moved
+    pack(); draw();
+    slide([{transform: 'translateX(70px)', opacity: 0}, {transform: 'none', opacity: 1}], 380);
+  }, 1500);
+}
+const roomFor = () => boxes.length + 1 < MAX_BOXES;
+// Put the current box with the packed ones and open an empty one
+function pack() { if (!box.length || !roomFor()) return false; boxes = [...boxes, box]; box = []; return true; }
+function add(id, from) {
+  if (left(id) <= 0) return;
+  if (box.length >= 12 && !pack()) return;
+  note = ''; box = [...box, id]; peeking = false; draw(); fly(box.length - 1, from);
+}
+$('items').onclick = e => { const b = e.target.closest('[data-add]'), m = e.target.closest('[data-more]')?.dataset.more; if (b) add(b.dataset.add, b.querySelector('svg')); if (m && left(m) > 0) { counts[m] = Math.min(50, (counts[m] || 0) + 1); drawExtras(); draw(); } };
+$('addPick').onclick = () => add(part.pick, $('pick'));
+$('slots').onclick = e => { const b = e.target.closest('[data-n]'); if (b) { box = box.filter((_, n) => n !== +b.dataset.n); peeking = false; draw(); } };
+$('sets').onclick = e => {
+  const b = e.target.closest('[data-set]'); if (!b) return;
+  // Each ready-made dozen is its own box. Anything already in the open box is packed first.
+  if (box.length && !pack()) return;
+  box = mixFor(sets[b.dataset.set].mix); peeking = false; draw();
+  box.forEach((_, n) => fly(n, null, n * 25));
+};
+$('clear').onclick = () => { note = ''; box = []; draw(); };
+$('packed').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.again && roomFor()) boxes = [...boxes, [...boxes[+b.dataset.again]]];
+  note = '';
+  if (b.dataset.toss) boxes = boxes.filter((_, n) => n !== +b.dataset.toss);
+  if (b.dataset.edit) { const n = +b.dataset.edit, open = boxes[n]; boxes = box.length ? boxes.map((x, i) => i === n ? box : x) : boxes.filter((_, i) => i !== n); box = open; peeking = true; }
+  draw();
+};
+$('peek').onclick = () => { peeking = !peeking; draw(); };
+$('copy').onclick = async () => {
+  const text = "Foster's Donuts\n" + lines(lang).map(([n, c]) => `${c} × ${n}`).join('\n');
+  try { await navigator.clipboard.writeText(text); $('copy').textContent = t('Copied', 'Copiada'); }
+  catch { $('copy').textContent = t("Couldn't copy", 'No se pudo copiar'); }
+  setTimeout(() => $('copy').textContent = t('Copy my list', 'Copiar mi lista'), 2000);
+};
+
+/* ---------- Photos ---------- */
+// Placeholder drawings, replaced by photos/<name>.jpg when that file exists
+const scene = s => `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${s}</svg>`;
+const put = (id, x, y, size) => by[id].art.replace('<svg ', `<svg x="${x}" y="${y}" width="${size}" height="${size}" style="position:static;width:${size}px;height:${size}px" `);
+const person = (x, y, skin, hair, top) => `<path d="M${x-55} 300v-${230-y}q0-40 55-40t55 40v${230-y}z" fill="${top}"/><rect x="${x-13}" y="${y-2}" width="26" height="40" rx="12" fill="${skin}"/><circle cx="${x}" cy="${y-22}" r="33" fill="${skin}"/><path d="M${x-35} ${y-20}q-2-40 35-40t35 40q-16-20-35-20t-35 20z" fill="${hair}"/>`;
+const drawings = {
+  owners: person(145,120,'#c98a5e','#3a1a14','#fff') + person(255,132,'#a96b45','#2b1210','#ffd35c') + '<rect y="212" width="400" height="88" fill="#e2638d"/>' + put('glazed',40,160,70) + put('maple',290,162,72),
+  customer: person(200,125,'#b97a50','#3a1a14','#ffd35c') + put('claw',222,140,96),
+  hero: '<rect width="400" height="300" fill="#e2638d"/><rect x="14" y="12" width="372" height="250" rx="8" fill="#fff6ec"/>' + ['glazed','maple','claw','chocbar','roll','glazed','maple','glazed','claw','glazed','chocbar','roll'].map((id, n) => put(id, 22 + n % 4 * 90, 14 + Math.floor(n / 4) * 80, 84)).join(''),
+  glazed: '<rect width="400" height="300" fill="#ffd35c"/>' + put('glazed',75,10,250),
+  tray: '<rect width="400" height="300" fill="#fff6ec"/>' + ['glazed','maple','claw','roll','chocbar','glazed','fritter','maple'].map((id, n) => put(id, 12 + n % 4 * 96, 25 + (n > 3) * 108, 90)).join(''),
+  sign: '<rect width="400" height="300" fill="#4a1526"/><circle cx="290" cy="60" r="22" fill="#ffe1ea"/><rect x="194" y="150" width="12" height="150" fill="#8d3a56"/><rect x="100" y="95" width="200" height="90" rx="18" fill="#f58fb0"/><text x="200" y="154" text-anchor="middle" font-family="Lilita One,Arial Black,sans-serif" font-size="42" fill="#4a1526">24 hrs</text>',
+};
+const alts = {hero:"Fresh glazed donuts on the rack at Foster's Donuts", owners:"The people who run Foster's Donuts", customer:"A Foster's Donuts customer", glazed:'A fresh glazed donut up close', tray:'A full tray of donuts', sign:"Foster's Donuts at night"};
+document.querySelectorAll('[data-photo]').forEach(f => {
+  const name = f.dataset.photo, img = new Image();
+  f.insertAdjacentHTML('afterbegin', scene(drawings[name]));
+  img.onload = () => { f.querySelector('svg').remove(); f.querySelector('figcaption').hidden = true; f.prepend(img); };
+  img.alt = alts[name];
+  img.src = `photos/${name}.jpg`;
+});
+
+/* ---------- Party planner ---------- */
+$('people-n').oninput = plan;
+$('people-n').onchange = () => { $('people-n').value = people(); plan(); };
+$('less').onclick = () => { $('people-n').value = Math.max(1, people() - 1); plan(); };
+$('more').onclick = () => { $('people-n').value = Math.min(500, people() + 1); plan(); };
+$('copyAsk').onclick = async () => {
+  try { await navigator.clipboard.writeText($('ask').textContent.slice(1, -1)); $('copyAsk').textContent = t('Copied', 'Copiado'); }
+  catch { $('copyAsk').textContent = t("Couldn't copy", 'No se pudo copiar'); }
+  setTimeout(plan, 2000);
+};
+
+/* ---------- Pickup orders (turned off here; orders are by phone) ---------- */
+const cupArt = svg(`<ellipse cx="50" cy="90" rx="32" ry="6" fill="#4a152622"/><path d="M24 28h52l-7 60H31z" fill="#fff"/><path d="M62 28h14l-7 60H58z" fill="#f3dbe2"/><path d="M26 46h48l-3 26H29z" fill="#f58fb0"/><rect x="19" y="16" width="62" height="13" rx="5" fill="#8d3a56"/>`);
+const holesArt = svg(dots([[31,70],[54,74],[75,65],[42,50],[64,47],[53,28]],14,'url(#dough)') + dots([[27,64],[50,68],[71,59],[38,44],[60,41],[49,22]],4,'#ffffff99'));
+let party = null;
+const counts = {};
+const lines = l => [...count([...boxes.flat(), ...box], l), ...(party ? [[l === 'es' ? `Surtido del panadero para ${party.n}` : `Baker's choice for ${party.n}`, party.total]] : []), ...extras.map(x => [x[l], counts[x.id] || 0])].filter(r => r[1]);
+const cost = () => Shop.price({boxes: [...boxes, box], extras: counts, any: party?.total || 0});
+function drawCost() {
+  const c = cost(), row = (name, value, cls = '') => `<div class="${cls}"><span>${name}</span><span>${value}</span></div>`;
+  $('cost').innerHTML = !lines('en').length ? '' : c.missing ? `<p>${t('Ask for the price when you call.', 'Pregunta el precio cuando llames.')}</p>`
+    : (c.save ? row(t('You save with dozens', 'Ahorras con docenas'), Shop.usd(c.save)) : '') + row(t('Subtotal', 'Subtotal'), Shop.usd(c.sub)) + (c.tax ? row(t('Sales tax', 'Impuesto'), Shop.usd(c.tax)) : '')
+      + row(t('Estimated total', 'Total estimado'), Shop.usd(c.total), 'sum') + `<p>${t('From our posted prices. The shop confirms your total when you call. Ask about dozens.', 'Según los precios del menú. La tienda confirma el total cuando llames. Pregunta por las docenas.')}</p>`;
+}
+function summary() {
+  drawCost();
+  drawMine();
+  document.querySelectorAll('[data-got]').forEach(e => { const n = counts[e.dataset.got] || 0; e.textContent = n ? t(`${n} in your order`, `${n} en tu pedido`) : t('Tap to add', 'Toca para agregar'); });
+  $('summary').innerHTML = lines(lang).map(([n, c]) => `<li><span>${esc(n)}</span><span>${c}</span></li>`).join('') || `<li>${t('Add donuts or a drink to start.', 'Agrega donas o una bebida para empezar.')}</li>`;
+}
+function drawExtras() {
+  $('extras').innerHTML = extras.map(x => `<label>${esc(x[lang])}<input type="number" inputmode="numeric" min="0" max="50" id="x-${esc(x.id)}" data-extra="${esc(x.id)}" value="${counts[x.id] || 0}"></label>`).join('');
+}
+$('extras').oninput = e => { counts[e.target.dataset.extra] = Math.min(50, Math.max(0, Math.floor(+e.target.value) || 0)); draw(); };
+$('orderAsk').onclick = () => { const n = people(); party = null; const total = planFor(n).total; party = {n, total}; draw(); $('order').scrollIntoView({behavior: calm ? 'auto' : 'smooth'}); };
+const stamp = d => new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16);
+const soonest = () => new Date(Date.now() + shop.lead * 60000);
+$('o-when').value = stamp(new Date(+soonest() + 5 * 60000));
+$('o-when').onchange = () => draw();
+// Follow the shelf: another order, a drop or a new batch changes what can be boxed
+let shelf = '';
+setInterval(() => { const now = JSON.stringify([Shop.stock().items, Shop.freeTotal(), items.map(i => Shop.free(i.id)), extras.map(x => Shop.free(x.id))]); if (now !== shelf) { const first = !shelf; shelf = now; if (!first) draw(); } }, 2000);
+function closedAt(when) {
+  if (shop.allDay) return false;
+  const d = shop.hours[when.getDay()], at = stamp(when).slice(11);
+  return !d.open || at < d.open || at > d.close;
+}
+// Add-ons are requests: the shop accepts or declines, and nothing can be taken off this way
+const canAdd = o => ['new', 'making'].includes(o.status) && o.addon?.state !== 'asked' && (o.adds || 0) < shop.rules.adds && new Date(o.when) - Date.now() > shop.rules.addCutoff * 60000;
+// The customer's own order: its status, running late, and canceling before the shop starts
+let sure = false;
+const myOrder = () => { let id; try { id = localStorage.getItem('fosters-mine'); } catch {} return id && Shop.orders().find(o => String(o.id) === id); };
+const changeMine = edit => { const id = myOrder()?.id; Shop.saveOrders(Shop.orders().map(o => o.id === id ? {...o, ...edit(o)} : o)); drawMine(); };
+function drawMine() {
+  const o = myOrder(); $('mine').hidden = !o; if (!o) return;
+  const state = {new:['Order received', 'Pedido recibido'], making:['Your order is being made', 'Estamos preparando tu pedido'], ready:['Ready for pickup', 'Listo para recoger'], done:['Picked up. Thank you!', 'Entregado. ¡Gracias!'], canceled:['Order canceled', 'Pedido cancelado']}[o.status];
+  const text = (id, s) => { if ($(id).textContent !== s) $(id).textContent = s; };
+  text('mine-state', `#${o.id}: ${t(...state)}`);
+  const active = !['done', 'canceled'].includes(o.status);
+  text('mine-info', !active ? '' : `${t('Pickup', 'Recoger')}: ${new Date(o.when).toLocaleString(t('en-US', 'es-US'), {weekday:'long', hour:'numeric', minute:'2-digit'})}. ${o.status === 'new' ? '' : t(`To cancel now, call ${shop.phone}.`, `Para cancelar ahora, llama al ${shop.phone}.`)}`);
+  const more = lines('en').reduce((a, [, c]) => a + c, 0), can = canAdd(o), asked = o.addon?.state === 'asked';
+  $('mine-add').hidden = !can || !more || more > shop.rules.addMax;
+  text('mine-add', t(`Ask to add ${more} more`, `Pedir ${more} más`));
+  text('mine-add-info', !active ? '' : [
+    asked ? t('We asked the shop about your extra items. They are not on your order until the shop accepts.', 'Le preguntamos a la tienda por tus artículos extra. No están en tu pedido hasta que la tienda acepte.')
+      : o.addon?.state === 'accepted' ? t('The shop added your extra items. You pay for everything at pickup.', 'La tienda agregó tus artículos extra. Pagas todo al recoger.')
+      : o.addon?.state === 'declined' ? t("The shop couldn't add your extra items. Your first order is still on.", 'La tienda no pudo agregar tus artículos extra. Tu primer pedido sigue en pie.') : '',
+    asked ? '' : !can ? t(`To add more, call ${shop.phone}.`, `Para agregar más, llama al ${shop.phone}.`)
+      : more > shop.rules.addMax ? t(`You can add up to ${shop.rules.addMax} items online. For more, call ${shop.phone}.`, `Puedes agregar hasta ${shop.rules.addMax} artículos en línea. Para más, llama al ${shop.phone}.`)
+      : more ? '' : t('Want more? Add it to your box above, then come back here.', '¿Quieres más? Agrégalo a tu caja arriba y regresa aquí.'),
+  ].filter(Boolean).join(' '));
+  $('mine-late').hidden = !active || (o.delays || 0) >= shop.rules.delays; $('mine-cancel').hidden = o.status !== 'new';
+  text('mine-late', t("I'll be 15 minutes later", 'Llego 15 minutos más tarde'));
+  text('mine-cancel', sure ? t('Tap again to cancel', 'Toca otra vez para cancelar') : t('Cancel order', 'Cancelar pedido'));
+}
+$('mine-late').onclick = () => {
+  const o = myOrder(); if (!o) return; const when = new Date(Math.max(new Date(o.when), Date.now()) + 15 * 60000);
+  if (closedAt(when)) { $('mine-info').textContent = t(`We're closed by then. Call ${shop.phone}.`, `A esa hora está cerrado. Llama al ${shop.phone}.`); return; }
+  if ((o.delays || 0) >= shop.rules.delays) return drawMine();
+  changeMine(x => ({was: x.was || x.when, movedBy: 'customer', delays: (x.delays || 0) + 1, when: when.toISOString()}));
+};
+$('mine-add').onclick = () => {
+  const o = myOrder(), extra = lines('en'), n = extra.reduce((a, [, c]) => a + c, 0);
+  if (!o || !canAdd(o) || !n || n > shop.rules.addMax) return drawMine();
+  changeMine(x => ({adds: (x.adds || 0) + 1, addon: {state: 'asked', ids: orderIds(), any: party?.total || 0, cost: cost(), lines: extra, linesEs: lines('es')}}));
+  emptyOrder(); $('sent').textContent = '';
+};
+function emptyOrder() { box = []; boxes = []; party = null; Object.keys(counts).forEach(k => delete counts[k]); drawExtras(); draw(); }
+$('mine-cancel').onclick = () => {
+  if (!sure) { sure = true; drawMine(); setTimeout(() => { sure = false; drawMine(); }, 5000); return; }
+  sure = false; if (myOrder()?.status === 'new') changeMine(() => ({status: 'canceled', from: 'new', reason: 'customer', ack: false})); else drawMine();
+};
+let mineWas = '';
+setInterval(() => { const now = JSON.stringify(myOrder() || ''); if (now !== mineWas) { mineWas = now; drawMine(); } }, 2000);
+// Returns what is wrong with an order, or nothing if it is fine
+function problem(when) {
+  if (!lines('en').length) return t('Add something to your order first.', 'Primero agrega algo a tu pedido.');
+  if (when < soonest()) return t(`Choose a time at least ${shop.lead} minutes from now.`, `Elige una hora al menos ${shop.lead} minutos después de ahora.`);
+  if (closedAt(when)) return t("We're closed then. Check our hours below.", 'A esa hora está cerrado. Revisa el horario abajo.');
+  return shortage();
+}
+$('form').onsubmit = e => {
+  e.preventDefault();
+  const when = new Date($('o-when').value), wrong = problem(when);
+  if (wrong) { $('sent').textContent = wrong; return; }
+  const all = Shop.orders(), id = Math.max(100, ...all.map(o => o.id)) + 1;
+  const ok = Shop.saveOrders([...all, {id, status:'new', name:$('o-name').value.trim(), phone:$('o-phone').value.trim(), when:when.toISOString(), note:$('o-note').value.trim(), ids:orderIds(), any:party?.total || 0, cost:cost(), lines:lines('en'), linesEs:lines('es'), packs:boxes.length ? [...boxes, box].filter(b => b.length).map(b => ({en:count(b, 'en'), es:count(b, 'es')})) : []}]);
+  if (!ok) { $('sent').textContent = t("This browser couldn't save the order.", 'Este navegador no pudo guardar el pedido.'); return; }
+  try { localStorage.setItem('fosters-mine', id); } catch {}
+  drawMine();
+  box = []; boxes = []; party = null; Object.keys(counts).forEach(k => delete counts[k]); $('o-note').value = ''; drawExtras(); draw();
+  $('sent').textContent = t(`Demo order ${id} saved. Nothing was sent to the shop. You can see it on the owner page.`, `Pedido de prueba ${id} guardado. No se envió nada a la tienda. Puedes verlo en la página de los dueños.`);
+};
+
+/* ---------- Three to try first ---------- */
+const tips = {
+  glazed: ['The classic. If you only get one, get this.', 'La clásica. Si solo pides una, que sea esta.'],
+  maple: ['Sweet maple icing on a soft bar.', 'Glaseado dulce de maple sobre una barra suave.'],
+  claw: ['A bigger pastry for a bigger appetite.', 'Una pieza más grande para más apetito.'],
+  fritter: ['Big, dark and craggy, with apple inside.', 'Grande, dorado y crujiente, con manzana.'],
+  buttermilk: ['Dense, tangy and glazed all over.', 'Densa, con un toque ácido y toda glaseada.'],
+};
+const shots = ['glazed', 'fritter', 'buttermilk']; // these have a real photo in the photos folder
+function drawFirsts() {
+  const picks = [...new Set([...['glazed', 'fritter', 'buttermilk'].map(sold), ...items.map(i => i.id)])].slice(0, 3);
+  $('firsts').innerHTML = picks.map(id => `<article>${shots.includes(id) ? `<img src="photos/${id}.jpg" alt="" width="700" height="700" loading="lazy">` : by[id].art}<h3>${esc(by[id][lang])}</h3>${tips[id] ? `<p>${t(...tips[id])}</p>` : ''}<button class="btn gold" data-first="${esc(id)}" aria-label="${t('Add', 'Agregar')} ${esc(by[id][lang])}">${t('Add to box', 'Agregar')}</button></article>`).join('');
+}
+$('firsts').onclick = e => {
+  const b = e.target.closest('[data-first]'); if (!b) return;
+  const before = boxes.length * 12 + box.length; add(b.dataset.first); const room = boxes.length * 12 + box.length !== before;
+  b.textContent = room ? t(`Added (${box.length} of 12)`, `Agregada (${box.length} de 12)`) : t("That's all we have", 'Es todo lo que hay');
+};
+
+/* ---------- The owner's settings ---------- */
+const time12 = s => { const [h, m] = s.split(':'); return `${h % 12 || 12}:${m} ${h < 12 ? 'am' : 'pm'}`; };
+function applyShop() {
+  const tel = 'tel:+1' + shop.phone.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, '');
+  const map = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(`Foster's Donuts ${shop.street} ${shop.city}`);
+  document.querySelectorAll('a[href^="tel:"]').forEach(a => a.href = tel);
+  document.querySelectorAll('a[href*="google.com/maps"]').forEach(a => a.href = map);
+  document.querySelectorAll('[data-shop]').forEach(e => e.textContent = shop[e.dataset.shop]);
+  document.querySelectorAll('[data-call]').forEach(e => e.textContent = `${t('Call', 'Llamar')} ${shop.phone}`);
+  $('title').textContent = shop.allDay ? t('Donuts in Delano, open 24 hours', 'Donas en Delano, las 24 horas') : t('Fresh donuts in Delano', 'Donas frescas en Delano');
+  const names = Array.from({length:7}, (_, n) => new Date(2023, 0, 1 + n).toLocaleDateString(t('en-US', 'es-US'), {weekday:'long'}));
+  $('hours').innerHTML = shop.allDay ? t('Open 24 hours, seven days a week.', 'Abierto las 24 horas, los siete días de la semana.')
+    : shop.hours.map((d, n) => `${names[n]}: ${d.open && d.close ? `${time12(d.open)} – ${time12(d.close)}` : t('closed', 'cerrado')}`).join('<br>');
+  const sized = shop.board.filter(g => g.sizes), cols = ['S', 'M', 'L', 'XL'].slice(0, Math.max(0, ...sized.map(g => g.sizes.findLastIndex(p => p) + 1)));
+  const full = {S: t('Small', 'Chico'), M: t('Medium', 'Mediano'), L: t('Large', 'Grande'), XL: t('Extra large', 'Extra grande')};
+  const table = (title, rows, heads, prices) => !rows.length ? '' : `<table><thead><tr><th scope="col">${title}</th>${heads}</tr></thead><tbody>${rows.map(g => { const more = lang === 'es' && g.lista || g.list; return `<tr><th scope="row"><b>${esc(g[lang] || g.en)}</b>${more ? `<span>${esc(more)}</span>` : ''}</th>${prices(g).map(p => `<td>${p ? money(p) : ''}</td>`).join('')}</tr>`; }).join('')}</tbody></table>`;
+  $('board').innerHTML = table(t('Donuts', 'Donas'), shop.board.filter(g => !g.sizes), `<th scope="col" aria-label="${t('Price', 'Precio')}"></th>`, g => [g.price])
+    + table(t('Drinks', 'Bebidas'), sized, cols.map(c => `<th scope="col" aria-label="${full[c]}">${c}</th>`).join(''), g => cols.map((_, n) => g.sizes[n]));
+  const deal = shop.special[lang] || shop.special.en || shop.special.es;
+  $('special').hidden = !(shop.special.on && deal);
+  $('special').firstElementChild.textContent = deal;
+  $('order').hidden = $('orderAsk').hidden = !shop.orders;
+}
+// When the owner page saves in another tab, show it here
+addEventListener('storage', e => { if (e.key === 'fosters-shop') location.reload(); });
+
+/* ---------- Language ---------- */
+document.querySelectorAll('[data-es]').forEach(e => e.dataset.en = e.textContent);
+const money = p => Shop.cents(p) === null ? esc(p) : Shop.usd(Shop.cents(p));
+function setLang() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-es]').forEach(e => e.textContent = e.dataset[lang]);
+  $('lang').textContent = t('Español', 'English');
+  $('lang').lang = t('es', 'en');
+  $('copy').textContent = t('Copy my list', 'Copiar mi lista');
+  $('dial').setAttribute('aria-label', t('Time of day in Delano', 'Hora del día en Delano'));
+  $('items').innerHTML = items.map(i => `<button data-add="${i.id}" aria-label="${t('Add','Agregar')} ${esc(i[lang])}">${i.art}${esc(i[lang])}${i.price ? `<span>${money(i.price)}</span>` : ''}<span data-left="${esc(i.id)}"></span></button>`).join('')
+    + extras.map(x => `<button data-more="${esc(x.id)}">${x.id === 'holes' ? holesArt : cupArt}${esc(x[lang])}${x.price ? `<span>${money(x.price)}</span>` : ''}<span data-got="${esc(x.id)}"></span></button>`).join('');  $('sets').innerHTML = sets.map((s, n) => `<button data-set="${n}"${s.now ? ' class="now"' : ''}><b>${s[lang]}</b><span>${t(s.den, s.des)}</span></button>`).join('');
+  applyShop(); drawMine(); drawFirsts(); drawExtras(); plan(); draw(); showPart();
+}
+$('lang').onclick = () => { lang = t('es', 'en'); setLang(); setHour(hour); stillText(); };
+
+/* ---------- Start: roll in to the time in Delano, or to a link such as #hour-20 ---------- */
+const link = asked.hour, begin = link ? +link % 24 : delano();
+addEventListener('hashchange', () => { if (/date-|hour-/.test(location.hash)) location.reload(); });
+// Rest the scene when it is off screen or when someone pauses it
+let paused = false, onScreen = true;
+const rest = () => $('day').classList.toggle('still', paused || !onScreen);
+new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; rest(); }).observe($('day'));
+const stillText = () => { $('still').textContent = paused ? t('Play motion', 'Activar movimiento') : t('Pause motion', 'Pausar movimiento'); $('still').setAttribute('aria-pressed', paused); };
+$('still').onclick = () => { paused = !paused; rest(); stillText(); };
+live = !link;
+setHour(calm || link ? begin : begin - 3);
+setLang();
+stillText();
+if (!calm && !link) glide(begin, 1600);
+}
+</script>
+</body>
+</html>

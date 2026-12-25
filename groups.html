@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donuts for offices, schools and events in Delano, CA | Foster's Donuts</title>
+<meta name="description" content="Order donuts for an office, school, church or team in Delano, CA. See how many you need and call Foster's Donuts at (661) 725-5381.">
+<!-- Concept only. Delete this line when the owners approve the site and it goes live. -->
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Lilita+One&display=swap">
+<style>
+:root{color-scheme:light;--wine:#4a1526;--gold:#ffd35c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--gold);color:var(--wine);font:17px/1.55 Figtree,"Segoe UI",sans-serif}
+h1,h2,.logo{font-family:"Lilita One","Arial Rounded MT Bold",sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6vw,5rem)}h2{font-size:1.6rem}p{margin:0;max-width:60ch}a{color:inherit}
+.note{background:var(--wine);color:#fff;font-size:14px;text-align:center;padding:8px 16px;max-width:none}
+header,main{max-width:1240px;margin:auto;padding:16px max(5vw,16px)}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px}.logo{font-size:1.6rem;text-decoration:none}
+main{display:grid;gap:clamp(30px,5vw,60px);padding-block:clamp(30px,5vw,70px)}
+.top{display:grid;gap:18px}.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:25px;background:var(--wine);color:#fff;font-weight:700;text-decoration:none}
+.btn.light{background:#fff;color:var(--wine)}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+li{background:#fff;border-radius:22px;padding:24px;display:grid;gap:6px}li b{font:400 2.6rem/1 "Lilita One",sans-serif}
+.draft{font-size:14px;padding:3px 12px;border:2px dashed;border-radius:14px;justify-self:start}
+:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+</style>
+</head>
+<body>
+<p class="note">Design concept. Not the official Foster's Donuts website.</p>
+<header><a class="logo" href="index.html">Foster's Donuts</a><a href="index.html">Main site</a></header>
+<main>
+  <div class="top">
+    <h1>Donuts for your office, school or team in Delano</h1>
+    <p>We figure 1.5 donuts for each person. Pick your own mix, or let the baker choose.</p>
+    <div class="row"><a class="btn" href="index.html#party">Plan your order</a><a class="btn light" id="call" href="tel:+16617255381">Call (661) 725-5381</a></div>
+  </div>
+  <ul>
+    <li><h2>Small office</h2><b>8 people</b><span>12 donuts, exactly 1 dozen</span></li>
+    <li><h2>Classroom</h2><b>24 people</b><span>36 donuts, exactly 3 dozen</span></li>
+    <li><h2>Team and families</h2><b>40 people</b><span>60 donuts, exactly 5 dozen</span></li>
+    <li><h2>Church morning</h2><b>80 people</b><span>120 donuts, exactly 10 dozen</span></li>
+  </ul>
+</main>
+<script src="shop.js"></script>
+<script>
+{ const phone = Shop.load().phone, a = document.getElementById('call'); a.textContent = `Call ${phone}`; a.href = 'tel:+1' + phone.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, ''); }
+</script>
+</body>
+</html>

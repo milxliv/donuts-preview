@@ -190,6 +190,25 @@ form :focus-visible{outline-color:var(--wine)}
 .big-call{display:block;width:100%;padding:20px;border-radius:20px;background:var(--gold);text-align:center;text-decoration:none;font:400 clamp(1.5rem,3.4vw,2.4rem)/1.1 var(--big)}
 .sheet :focus-visible{outline-color:var(--wine)}
 
+/* Your list, to read out on the phone */
+#call{width:min(560px,100%);max-width:none;height:min(860px,100%);max-height:none;margin:auto;padding:0;border:0;border-radius:24px;background:#fff;color:var(--wine);color-scheme:light}
+#call[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#call::backdrop{background:#2b0c16b3}
+html:has(#call[open]){overflow:hidden}
+#call :focus-visible{outline-color:var(--wine)}
+#call h2:focus{outline:none}
+.c-top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 20px;padding-top:max(16px,env(safe-area-inset-top))}
+.c-top h2{font-size:2rem}
+.c-top button{flex:none;min-height:44px;padding:0 16px;border:2px solid var(--wine);border-radius:22px;background:none;color:var(--wine);font-weight:700}
+#call-body{overflow-y:auto;padding:4px 20px 24px;display:grid;gap:16px;align-content:start}
+#call-body h3{font-size:1.15rem;margin:6px 0 0}
+#call-body ul{list-style:none;margin:0;padding:0}
+#call-body li{border-bottom:1px solid #4a152633}
+#call-body li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;align-items:center;min-height:52px;font-size:1.3rem;font-weight:700;line-height:1.2}
+#call-body li b{font:400 1.7rem/1 var(--big);text-align:center}
+#call-foot{display:grid;gap:10px;padding:14px 20px;padding-bottom:max(16px,env(safe-area-inset-bottom));background:#ffe1ea;text-align:center}
+@media(max-width:600px){#call{width:100%;height:100%;height:100dvh;border-radius:0}}
+
 /* People, photos, parties, visit */
 .people .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(24px,5vw,72px)}
 .people .in>div{display:grid;gap:16px;align-content:start}
@@ -386,9 +405,14 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-betwe
 <div class="bar">
   <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Fosters+Donuts+1213+Cecil+Ave+Delano+CA+93215" data-es="Cómo llegar">Directions</a>
   <a class="btn" href="tel:+16617255381" data-es="Llamar">Call</a>
-  <a class="btn gold" href="#fill" data-es="Pedir">Order</a>
+  <a id="bar-order" class="btn gold" href="#fill" data-es="Pedir">Order</a>
 </div>
 
+<dialog id="call" aria-labelledby="call-h">
+  <div class="c-top"><h2 id="call-h" tabindex="-1"></h2><button id="call-x"></button></div>
+  <div id="call-body"></div>
+  <div id="call-foot"></div>
+</dialog>
 <script src="shop.js"></script>
 <script>
 {
@@ -857,6 +881,8 @@ function drawCost() {
       + row(t('Estimated total', 'Total estimado'), Shop.usd(c.total), 'sum') + `<p>${t('From our posted prices. The shop confirms your total when you call. Ask about dozens.', 'Según los precios del menú. La tienda confirma el total cuando llames. Pregunta por las docenas.')}</p>`;
 }
 function summary() {
+  const total = lines('en').reduce((a, [, c]) => a + c, 0);
+  $('bar-order').textContent = total ? t(`Order (${total})`, `Pedir (${total})`) : t('Order', 'Pedir');
   drawCost();
   drawMine();
   document.querySelectorAll('[data-got]').forEach(e => { const n = counts[e.dataset.got] || 0; e.textContent = n ? t(`${n} in your order`, `${n} en tu pedido`) : t('Tap to add', 'Toca para agregar'); });
@@ -866,7 +892,7 @@ function drawExtras() {
   $('extras').innerHTML = extras.map(x => `<label>${esc(x[lang])}<input type="number" inputmode="numeric" min="0" max="50" id="x-${esc(x.id)}" data-extra="${esc(x.id)}" value="${counts[x.id] || 0}"></label>`).join('');
 }
 $('extras').oninput = e => { counts[e.target.dataset.extra] = Math.min(50, Math.max(0, Math.floor(+e.target.value) || 0)); draw(); };
-$('orderAsk').onclick = () => { const n = people(); party = null; const total = planFor(n).total; party = {n, total}; draw(); $('order').scrollIntoView({behavior: calm ? 'auto' : 'smooth'}); };
+$('orderAsk').onclick = () => { const n = people(); party = null; const total = planFor(n).total; party = {n, total}; draw(); openCall(); };
 const stamp = d => new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16);
 const soonest = () => new Date(Date.now() + shop.lead * 60000);
 $('o-when').value = stamp(new Date(+soonest() + 5 * 60000));
@@ -946,6 +972,34 @@ $('form').onsubmit = e => {
   $('sent').textContent = t(`Demo order ${id} saved. Nothing was sent to the shop. You can see it on the owner page.`, `Pedido de prueba ${id} guardado. No se envió nada a la tienda. Puedes verlo en la página de los dueños.`);
 };
 
+/* ---------- Your list, to read out on the phone ----------
+   It stays open during the call, so the list is there when people switch back from the phone app. */
+function drawCall() {
+  const groups = [], c = cost();
+  for (const b of [...boxes, box].filter(b => b.length)) {
+    const key = [...b].sort().join(), same = groups.find(g => g.key === key);
+    if (same) same.n++; else groups.push({key, n: 1, rows: count(b, lang)});
+  }
+  const many = groups.length > 1 || groups.some(g => g.n > 1);
+  groups.forEach((g, i) => g.title = g.n > 1 ? t(`${g.n} boxes, each with:`, `${g.n} cajas, cada una con:`) : !many ? '' : i ? t('Another box with:', 'Otra caja con:') : t('One box with:', 'Una caja con:'));
+  if (party) groups.push({rows: [[t(`donuts, baker's choice, for ${party.n} people`, `donas a elección del panadero, para ${party.n} personas`), party.total]]});
+  const more = extras.filter(x => counts[x.id]).map(x => [x[lang], counts[x.id]]);
+  if (more.length) groups.push({title: groups.length ? t('And also:', 'Y también:') : '', rows: more});
+  $('call-h').textContent = t('Your order', 'Tu pedido');
+  $('call-x').textContent = t('Change', 'Cambiar');
+  $('call-body').innerHTML = groups.map(g => `${g.title ? `<h3>${g.title}</h3>` : ''}<ul>${g.rows.map(([name, q]) => `<li><b>${q}</b><span>${esc(name)}</span></li>`).join('')}</ul>`).join('')
+    + (c.missing ? '' : `<p>${t(`About ${Shop.usd(c.total)}. Pay when you pick up.`, `Unos ${Shop.usd(c.total)}. Paga al recoger.`)}</p>`);
+  $('call-foot').innerHTML = `<a class="big-call" href="${esc(document.querySelector('.bar a[href^="tel:"]').href)}">${t('Call', 'Llamar')} ${esc(shop.phone)}</a><p>${t('Use speaker, then come back here to read your list.', 'Usa el altavoz y regresa aquí para leer tu lista.')}</p>`;
+}
+const keepCall = () => { try { sessionStorage.setItem('fosters-call', $('call').open ? '1' : ''); } catch {} };
+function openCall() { if (!lines('en').length) return; drawCall(); if (!$('call').open) $('call').showModal(); $('call-body').scrollTop = 0; $('call-h').focus(); keepCall(); }
+$('call').onclose = keepCall;
+$('call-x').onclick = () => { $('call').close(); $('fill').scrollIntoView({behavior: calm ? 'auto' : 'smooth'}); };
+// With something in the order, every Order and Call button leads here
+document.addEventListener('click', e => {
+  const a = e.target.closest('#go-order, #order a[href^="tel:"], .bar a:not([href*="google.com/maps"])');
+  if (a && lines('en').length) { e.preventDefault(); openCall(); }
+});
 /* ---------- Three to try first ---------- */
 const tips = {
   glazed: ['The classic. If you only get one, get this.', 'La clásica. Si solo pides una, que sea esta.'],
@@ -1021,6 +1075,7 @@ setHour(calm || link ? begin : begin - 3);
 setLang();
 stillText();
 if (!calm && !link) glide(begin, 1600);
+try { if (sessionStorage.getItem('fosters-call')) openCall(); } catch {}
 }
 </script>
 </body>

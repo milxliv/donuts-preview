@@ -265,6 +265,14 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-betwe
  .bar .btn{padding:0 8px}.bar{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;position:fixed;inset:auto 0 0;z-index:8;padding:10px 16px;background:var(--bg)}
  footer{padding-bottom:110px}
 }
+main{overflow-x:clip} /* keeps phones from sliding sideways */
+/* Opening: the donut clock rolls in. If anything goes wrong it clears itself after 4 seconds. */
+#intro{position:fixed;inset:0;z-index:50;display:grid;place-content:center;justify-items:center;gap:28px;overflow:hidden;background:#ffd35c;color:#4a1526;animation:intro-off .3s 4s forwards}
+#intro[hidden]{display:none}
+#intro div{width:min(72vw,52vh,380px);aspect-ratio:1}
+#intro svg{display:block;width:100%;height:100%;overflow:visible}
+#intro p{margin:0;font:400 clamp(2.2rem,9vw,3.6rem)/1 var(--big)}
+@keyframes intro-off{to{opacity:0;visibility:hidden}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.car{transform:translateX(1010px)}.car.b,.car.c,.petal,#still{display:none}}
 </style>
 <meta property="og:title" content="Fresh donuts in Delano">
@@ -283,6 +291,11 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-betwe
   <linearGradient id="beam"><stop stop-color="#fff3b8" stop-opacity=".85"/><stop offset="1" stop-color="#fff3b8" stop-opacity="0"/></linearGradient>
   <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity=".82"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient>
 </defs></svg>
+<div id="intro" aria-hidden="true" hidden><div></div><p>Foster's Donuts</p></div>
+<script>
+// Once per visit, and never for people who turned motion off or followed a link to one part of the page
+try { if (!location.hash && !sessionStorage.getItem('fosters-hello') && !matchMedia('(prefers-reduced-motion: reduce)').matches) { sessionStorage.setItem('fosters-hello', '1'); document.getElementById('intro').hidden = false; } } catch {}
+</script>
 <div class="note"><p data-es="Diseño de muestra. No es el sitio oficial de Foster's Donuts.">Design concept. Not the official Foster's Donuts website.</p></div>
 <header><div class="in">
   <a class="logo" href="#top">Foster's Donuts</a>
@@ -1074,6 +1087,23 @@ setHour(calm || link ? begin : begin - 3);
 setLang();
 stillText();
 if (!calm && !link) glide(begin, 1600);
+if (!$('intro').hidden) {
+  const intro = $('intro'), wheel = intro.firstElementChild, off = () => { intro.remove(); removeEventListener('keydown', off); };
+  intro.onclick = off; addEventListener('keydown', off);
+  wheel.append($('dial').firstElementChild.cloneNode(true));
+  const spin = wheel.querySelector('#spin'), face = wheel.querySelector('#clock'); face.style.font = getComputedStyle($('clock')).font;
+  wheel.querySelector('svg').lastElementChild.setAttribute('fill', '#4a1526');
+  spin.removeAttribute('id'); face.removeAttribute('id');
+  const size = wheel.offsetWidth, far = (innerWidth + size) / 2 + 20, now = delano(); let t0;
+  const roll = at => {
+    if (!intro.isConnected) return;
+    const k = Math.min(1, (at - (t0 ??= at)) / 1350), x = -far * (1 - k) ** 2.4, turn = now * 15 + x / (size / 2) * 180 / Math.PI; // turns exactly as far as it travels
+    wheel.style.transform = `translateX(${x}px)`; spin.setAttribute('transform', `rotate(${turn})`); face.textContent = clock((turn / 15 % 24 + 24) % 24);
+    if (k < 1) return requestAnimationFrame(roll);
+    intro.animate([{transform: 'none'}, {transform: 'translateY(-100%)'}], {duration: 380, delay: 400, easing: 'cubic-bezier(.6,0,.8,.4)', fill: 'forwards'}).onfinish = off;
+  };
+  wheel.style.transform = `translateX(${-far}px)`; requestAnimationFrame(roll);
+}
 try { if (sessionStorage.getItem('fosters-call')) openCall(); } catch {}
 }
 </script>
